@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "example-pk-module",
+  "title": "Example module · Routes and bioavailability",
+  "version": 1,
+  "description": "Provisional general nursing education. A minimal module template with two distinct scenarios for one concept.",
+  "topics": [
+    { "id": "foundational-pharmacology", "label": "Foundational pharmacology and PK/PD" }
+  ],
+  "challenges": [
+    {
+      "id": "iv-fraction-delivered",
+      "topicId": "foundational-pharmacology",
+      "subdomain": "Bioavailability",
+      "concept": "systemic-bioavailability",
+      "variantGroup": "compare-systemic-availability",
+      "title": "From infusion bag to circulation",
+      "objective": "Explain how route affects the fraction of an administered dose reaching systemic circulation.",
+      "difficulty": 1,
+      "clinicalStem": "During orientation, a student compares a successfully infused IV medication with an oral medication. Which statement accurately describes the IV dose?",
+      "choices": [
+        "The infused dose is delivered directly to the systemic circulation.",
+        "The infused dose must be absorbed through the intestinal lining.",
+        "Intestinal metabolism removes part of the IV dose before it reaches the systemic circulation."
+      ],
+      "correctChoices": [0],
+      "rationale": "A successfully administered IV dose enters the circulation directly and has systemic bioavailability of 100%. It can still distribute and undergo metabolism and elimination after administration. Oral doses must be absorbed and can undergo presystemic metabolism.",
+      "hints": ["Trace the medication from the site of administration to the bloodstream."],
+      "references": ["OpenStax, Pharmacology for Nurses, Pharmacokinetics."],
+      "verification": "provisional",
+      "examRelevant": false
+    },
+    {
+      "id": "oral-first-pass-loss",
+      "topicId": "foundational-pharmacology",
+      "subdomain": "Bioavailability",
+      "concept": "systemic-bioavailability",
+      "variantGroup": "compare-systemic-availability",
+      "title": "The first-pass explanation",
+      "objective": "Explain how route affects the fraction of an administered dose reaching systemic circulation.",
+      "difficulty": 2,
+      "clinicalStem": "A fictional medication is fully absorbed from the intestine. Hepatic enzymes inactivate a portion during its first pass through the liver. What does that imply about the oral dose?",
+      "choices": [
+        "Full intestinal absorption ensures 100% reaches systemic circulation unchanged.",
+        "Less than the full oral dose reaches systemic circulation unchanged.",
+        "Medication reaching the intestinal wall has already entered systemic circulation."
+      ],
+      "correctChoices": [1],
+      "rationale": "Bioavailability refers to the unchanged fraction reaching systemic circulation. Most intestinal venous drainage reaches the liver through the portal circulation. First-pass metabolism can reduce systemic bioavailability even with complete absorption.",
+      "hints": ["Distinguish crossing the intestinal wall from reaching the systemic circulation unchanged."],
+      "references": ["OpenStax, Pharmacology for Nurses, Pharmacokinetics."],
+      "verification": "provisional",
+      "examRelevant": false
+    }
+  ]
+}

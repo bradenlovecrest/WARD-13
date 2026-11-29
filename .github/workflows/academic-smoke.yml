@@ -1,0 +1,61 @@
+name: WARD 13 Academic Edition QA
+
+on:
+  push:
+    branches: [academic/pathopharm-final]
+    paths:
+      - academic/**
+      - playtest/cinematic-episode/**
+      - playtest/visual-lab-realistic/assets/**
+      - playtest/treatment-room/audio/**
+      - .github/workflows/academic-smoke.yml
+  pull_request:
+    branches: [main]
+    paths:
+      - academic/**
+      - playtest/cinematic-episode/**
+      - playtest/visual-lab-realistic/assets/**
+      - playtest/treatment-room/audio/**
+      - .github/workflows/academic-smoke.yml
+
+permissions:
+  contents: read
+
+jobs:
+  academic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate bundled learning content
+        run: |
+          node academic/tools/validate-packs.mjs
+          node academic/tools/validate-packs.mjs --blueprint academic/schema/example-module.json academic/schema/example-blueprint.json
+      - name: Run study engine tests
+        run: node --test academic/tests/*.test.js
+
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    needs: academic
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+    env:
+      BROWSER_ENGINE: ${{ matrix.engine }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install the browser test engine
+        working-directory: academic
+        run: |
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install --with-deps "$BROWSER_ENGINE"
+      - name: Run desktop and mobile viewport checks
+        run: node academic/tests/browser.mjs

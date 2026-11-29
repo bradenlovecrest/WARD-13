@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WARD-13 Academic Edition study blueprint",
+  "description": "Selection settings for a content pack. Topic and concept references use the IDs in that pack.",
+  "type": "object",
+  "properties": {
+    "id": { "$ref": "#/$defs/id" },
+    "title": { "type": "string", "pattern": "\\S" },
+    "mode": { "enum": ["guided", "story", "exam", "nightmare", "weak", "custom"] },
+    "length": { "type": "integer", "minimum": 1, "maximum": 9007199254740991 },
+    "weights": {
+      "type": "object",
+      "description": "Relative sampling weights by topic ID.",
+      "propertyNames": { "$ref": "#/$defs/id" },
+      "additionalProperties": { "type": "number", "minimum": 0 }
+    },
+    "topics": { "$ref": "#/$defs/ids" },
+    "excludeTopics": { "$ref": "#/$defs/ids" },
+    "modules": { "$ref": "#/$defs/modules" },
+    "excludeModules": { "$ref": "#/$defs/modules" },
+    "excludeConcepts": { "$ref": "#/$defs/ids" },
+    "excludeChallenges": { "$ref": "#/$defs/ids" },
+    "difficulties": { "type": "array", "uniqueItems": true, "items": { "enum": [1, 2, 3] } },
+    "formats": { "type": "array", "uniqueItems": true, "items": { "enum": ["single", "multi"] } },
+    "includeProvisional": { "type": "boolean", "description": "Exam mode excludes provisional questions by default." },
+    "examRelevantOnly": { "type": "boolean" }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "ids": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
+    "modules": {
+      "type": "array",
+      "uniqueItems": true,
+      "description": "Exact module names from questions. For an item with no module, its subdomain is the module name.",
+      "items": { "type": "string", "pattern": "\\S" }
+    }
+  }
+}

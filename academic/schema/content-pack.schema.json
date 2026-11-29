@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WARD-13 Academic Edition content pack",
+  "description": "Versioned educational content. The game validator also checks identifiers, references, answer indexes and case graph integrity.",
+  "type": "object",
+  "required": ["schemaVersion", "id", "title", "version", "topics", "challenges"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "id": { "$ref": "#/$defs/id" },
+    "title": { "$ref": "#/$defs/text" },
+    "version": { "type": "integer", "minimum": 1, "maximum": 9007199254740991 },
+    "description": { "type": "string" },
+    "topics": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/topic" } },
+    "challenges": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/challenge" } },
+    "cases": { "type": "array", "items": { "$ref": "#/$defs/case" } },
+    "puzzles": { "type": "array", "items": { "$ref": "#/$defs/puzzle" } }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$", "description": "Stable lowercase identifier with optional hyphens." },
+    "text": { "type": "string", "pattern": "\\S" },
+    "texts": { "type": "array", "items": { "$ref": "#/$defs/text" } },
+    "topic": {
+      "type": "object",
+      "required": ["id", "label"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "label": { "$ref": "#/$defs/text" }
+      }
+    },
+    "challenge": {
+      "type": "object",
+      "description": "An original single-best-answer item or select-all item. Two distinct scenarios can share a concept and variant group.",
+      "required": ["id", "topicId", "title", "objective", "concept", "subdomain", "difficulty", "clinicalStem", "choices", "correctChoices", "rationale", "references", "verification", "examRelevant"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "topicId": { "$ref": "#/$defs/id" },
+        "title": { "$ref": "#/$defs/text" },
+        "objective": { "$ref": "#/$defs/text" },
+        "difficulty": { "enum": [1, 2, 3] },
+        "clinicalStem": { "$ref": "#/$defs/text" },
+        "choices": { "type": "array", "minItems": 2, "uniqueItems": true, "items": { "$ref": "#/$defs/text" } },
+        "correctChoices": {
+          "type": "array",
+          "description": "Zero-based indexes before shuffling. One index specifies single-best-answer. Multiple indexes specify select-all.",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "integer", "minimum": 0 }
+        },
+        "rationale": { "$ref": "#/$defs/text" },
+        "hints": { "$ref": "#/$defs/texts" },
+        "references": { "allOf": [{ "$ref": "#/$defs/texts" }, { "minItems": 1 }] },
+        "concept": { "$ref": "#/$defs/id" },
+        "subdomain": { "$ref": "#/$defs/text" },
+        "module": { "$ref": "#/$defs/text" },
+        "medications": { "allOf": [{ "$ref": "#/$defs/texts" }, { "uniqueItems": true }] },
+        "disorders": { "allOf": [{ "$ref": "#/$defs/texts" }, { "uniqueItems": true }] },
+        "verification": { "enum": ["provisional", "verified"] },
+        "examRelevant": { "type": "boolean" },
+        "variantGroup": { "$ref": "#/$defs/id" },
+        "evidence": { "$ref": "#/$defs/text" },
+        "labs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "value", "range"],
+            "properties": {
+              "name": { "$ref": "#/$defs/text" },
+              "value": { "$ref": "#/$defs/text" },
+              "range": { "$ref": "#/$defs/text" }
+            }
+          }
+        }
+      }
+    },
+    "case": {
+      "type": "object",
+      "required": ["id", "title", "summary", "start", "steps"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "title": { "$ref": "#/$defs/text" },
+        "summary": { "$ref": "#/$defs/text" },
+        "start": { "$ref": "#/$defs/id" },
+        "steps": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/step" } }
+      }
+    },
+    "step": {
+      "type": "object",
+      "required": ["id", "challengeId", "success"],
+      "properties": {
+        "id": { "allOf": [{ "$ref": "#/$defs/id" }, { "not": { "const": "complete" } }] },
+        "title": { "$ref": "#/$defs/text" },
+        "challengeId": { "$ref": "#/$defs/id" },
+        "success": {
+          "description": "An allowed next step, a choice between allowed next steps, or the reserved terminal value complete.",
+          "oneOf": [
+            { "$ref": "#/$defs/id" },
+            { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "allOf": [{ "$ref": "#/$defs/id" }, { "not": { "const": "complete" } }] } }
+          ]
+        },
+        "retry": { "$ref": "#/$defs/id" },
+        "feedback": { "$ref": "#/$defs/text" },
+        "retryFeedback": { "$ref": "#/$defs/text" },
+        "patientState": { "$ref": "#/$defs/text" }
+      }
+    },
+    "puzzle": {
+      "type": "object",
+      "description": "A clinical classification puzzle. Each item belongs to one of the declared groups.",
+      "required": ["id", "title", "summary", "verification", "topicId", "references", "items", "groups", "rationale"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "title": { "$ref": "#/$defs/text" },
+        "summary": { "$ref": "#/$defs/text" },
+        "verification": { "enum": ["provisional", "verified"] },
+        "topicId": { "$ref": "#/$defs/id" },
+        "references": { "allOf": [{ "$ref": "#/$defs/texts" }, { "minItems": 1 }] },
+        "rationale": { "$ref": "#/$defs/text" },
+        "items": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": ["id", "label", "group"],
+            "properties": {
+              "id": { "$ref": "#/$defs/id" },
+              "label": { "$ref": "#/$defs/text" },
+              "group": { "$ref": "#/$defs/id" }
+            }
+          }
+        },
+        "groups": {
+          "type": "array",
+          "minItems": 2,
+          "items": { "$ref": "#/$defs/topic" }
+        }
+      }
+    }
+  }
+}
