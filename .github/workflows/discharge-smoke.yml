@@ -1,0 +1,37 @@
+name: WARD-13 Discharge prototype QA
+
+on:
+  pull_request:
+    branches: [academic/pathopharm-final]
+    paths:
+      - 'discharge/**'
+      - 'academic/presentation.js'
+      - 'academic/styles.css'
+      - 'playtest/cinematic-episode/assets/**'
+      - 'playtest/visual-lab-realistic/assets/**'
+      - '.github/workflows/discharge-smoke.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  prototype:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test discharge/tests/investigation.test.js
+      - run: |
+          npm install --prefix discharge --no-save --no-package-lock playwright@1.56.1
+          cd discharge
+          npx playwright install --with-deps "$BROWSER_ENGINE"
+          node tests/browser.mjs
+        env:
+          BROWSER_ENGINE: ${{ matrix.engine }}

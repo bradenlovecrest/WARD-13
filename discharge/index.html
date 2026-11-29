@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111819">
+  <title>The 00:13 Discharge | WARD-13</title>
+  <link rel="stylesheet" href="../academic/styles.css">
+  <link rel="stylesheet" href="./slice.css">
+  <script type="module" src="./slice.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#investigation">Skip to investigation</a>
+  <header class="masthead">
+    <span class="brand">WARD-13 <small>The 00:13 Discharge</small></span>
+    <div class="toolbar">
+      <button id="open-journal" type="button">Evidence journal</button>
+      <button id="open-settings" type="button">Settings</button>
+    </div>
+  </header>
+  <main id="investigation" class="slice" tabindex="-1">
+    <section id="scene" class="ward" aria-labelledby="location">
+      <div id="scene-view" class="scene-view"></div>
+      <section class="transmission">
+        <p class="record-label">N.U.R.S.E. · Intercom</p>
+        <p id="nurse-line"></p>
+        <div class="toolbar"><button id="play-intro" type="button">Play recorded orientation</button><span id="voice-status" role="status"></span></div>
+      </section>
+    </section>
+    <div id="interaction"></div>
+    <p id="story-status" class="system-status" role="status"></p>
+    <nav id="rooms" aria-label="Ward locations"></nav>
+  </main>
+  <dialog id="journal-dialog" aria-labelledby="journal-title">
+    <h2 id="journal-title">Evidence journal</h2>
+    <div id="journal-entries"></div>
+    <form method="dialog"><button autofocus>Close journal</button></form>
+  </dialog>
+  <dialog id="settings-dialog" aria-labelledby="settings-title">
+    <h2 id="settings-title">Presentation settings</h2>
+    <div class="settings">
+      <label for="horror-intensity">Horror intensity</label>
+      <select id="horror-intensity"><option value="off">Off</option><option value="low">Low</option><option value="full">Full</option></select>
+      <label><input id="scares-enabled" type="checkbox"> Optional reflection scare</label>
+      <label><input id="voice-enabled" type="checkbox"> Tavi recording</label>
+      <label><input id="ambience" type="checkbox"> Room ambience</label>
+      <label for="audio-volume">Audio volume</label>
+      <input id="audio-volume" type="range" min="0" max="100" value="45">
+      <label for="assistance">Investigation assistance</label>
+      <select id="assistance"><option value="hints">Optional hints</option><option value="quiet">No hints</option></select>
+      <p class="muted">Captions, evidence and clinical options remain available with every setting.</p>
+    </div>
+    <form method="dialog"><button autofocus>Close settings</button></form>
+  </dialog>
+</body>
+</html>
