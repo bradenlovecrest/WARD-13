@@ -213,10 +213,10 @@ async function verifyStory(page, pack, campaignRoom) {
       const first = room.puzzle.answer[0];
       await page.locator(`#puzzle-form [data-puzzle-step="${first}"]`).focus();
       await page.keyboard.press('Enter');
-      assert.equal(await page.locator('#puzzle-order').innerText(), room.puzzle.steps[first]);
+      assert.deepEqual(await page.locator('#puzzle-order li').allTextContents(), [room.puzzle.steps[first]]);
       await gotoAcademic(page);
       await page.locator('#resume-session').click();
-      assert.equal(await page.locator('#puzzle-order').innerText(), room.puzzle.steps[first]);
+      assert.deepEqual(await page.locator('#puzzle-order li').allTextContents(), [room.puzzle.steps[first]]);
       assert.equal(await page.locator(`#puzzle-form [data-puzzle-step="${first}"]`).isDisabled(), true);
       await solveSequence(page, room.puzzle, {start: 1});
     } else if (room.puzzle) {
