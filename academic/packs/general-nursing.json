@@ -1,0 +1,2633 @@
+{
+  "schemaVersion": 1,
+  "id": "general-nursing",
+  "version": 1,
+  "title": "General Nursing and Pharmacology Foundations",
+  "description": "Original provisional adult nursing and pharmacology practice across eleven domains. Shared concepts recur in fresh scenarios and branching cases. Faculty alignment and verification are pending.",
+  "topics": [
+    {
+      "id": "pharmacology",
+      "label": "Foundational pharmacology and PK/PD"
+    },
+    {
+      "id": "inflammation-immunity-infection",
+      "label": "Inflammation, immunity and infection"
+    },
+    {
+      "id": "fluids-electrolytes-abgs",
+      "label": "Fluids, electrolytes and ABGs"
+    },
+    {
+      "id": "respiratory",
+      "label": "Respiratory"
+    },
+    {
+      "id": "cardiovascular",
+      "label": "Cardiovascular"
+    },
+    {
+      "id": "endocrine",
+      "label": "Endocrine"
+    },
+    {
+      "id": "gastrointestinal-liver",
+      "label": "Gastrointestinal and liver"
+    },
+    {
+      "id": "integumentary-musculoskeletal",
+      "label": "Integumentary and musculoskeletal"
+    },
+    {
+      "id": "neurology",
+      "label": "Neurology"
+    },
+    {
+      "id": "hematology",
+      "label": "Hematology"
+    },
+    {
+      "id": "renal-urinary",
+      "label": "Renal and urinary"
+    }
+  ],
+  "challenges": [
+    {
+      "id": "pk-dose-review",
+      "topicId": "pharmacology",
+      "subdomain": "Pharmacokinetics",
+      "concept": "renal-drug-clearance",
+      "title": "A medication due during a change in kidney function",
+      "objective": "Explain why impaired elimination can increase drug exposure.",
+      "difficulty": 1,
+      "clinicalStem": "A stable adult's kidney function declines during admission. A maintenance drug eliminated largely unchanged in the urine is due. Which action best addresses the pharmacokinetic change?",
+      "choices": [
+        "Assume reduced renal clearance lowers drug exposure.",
+        "Verify the current plan with the prescriber or pharmacist before administration and review indicated monitoring.",
+        "Double the scheduled dose to offset the lower filtration.",
+        "Use the usual dose because the route is oral."
+      ],
+      "correctChoices": [
+        1
+      ],
+      "rationale": "Reduced renal clearance can lengthen half-life and raise exposure across repeated doses. Verify drug-specific dosing and monitoring for the patient's current function. Oral administration does not bypass renal elimination.",
+      "hints": [
+        "Consider what happens when a repeated dose arrives before the preceding dose has been cleared."
+      ],
+      "references": [
+        "MSD Manual Professional Edition, Clinical Pharmacology, Overview of Pharmacokinetics",
+        "U.S. National Library of Medicine, DailyMed drug labeling, product-specific professional information"
+      ],
+      "medications": [],
+      "disorders": [],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "renal-drug-clearance"
+    },
+    {
+      "id": "pk-sedation-review",
+      "topicId": "pharmacology",
+      "subdomain": "Pharmacokinetics",
+      "concept": "renal-drug-clearance",
+      "title": "Drowsiness after a stable home regimen",
+      "objective": "Recognize accumulation during renal impairment.",
+      "difficulty": 2,
+      "clinicalStem": "An adult who uses gabapentin for neuropathic pain becomes unusually drowsy after several usual doses during admission. Kidney function has deteriorated. The patient is readily arousable and breathing normally. What is the best next action?",
+      "choices": [
+        "Add the next scheduled gabapentin dose early.",
+        "Conclude that drug tolerance caused the drowsiness.",
+        "Assess the new sedation and review the dosing interval and indication with the care team before the next dose.",
+        "Conclude that unchanged doses cannot cause adverse effects."
+      ],
+      "correctChoices": [
+        2
+      ],
+      "rationale": "Gabapentin is cleared through the kidneys. Declining clearance can raise exposure even when the prescription is unchanged. New sedation warrants assessment and a dose review, including other sedating medications and non-drug causes.",
+      "hints": [
+        "The dose is unchanged, but the patient's ability to clear it has changed."
+      ],
+      "references": [
+        "MSD Manual Professional Edition, Clinical Pharmacology, Overview of Pharmacokinetics",
+        "U.S. National Library of Medicine, DailyMed drug labeling, product-specific professional information"
+      ],
+      "medications": [
+        "gabapentin"
+      ],
+      "disorders": [],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "renal-drug-clearance"
+    },
+    {
+      "id": "pd-antagonist",
+      "topicId": "pharmacology",
+      "subdomain": "Pharmacodynamics",
+      "concept": "receptor-antagonism",
+      "title": "Reversal and reassessment",
+      "objective": "Connect receptor antagonism to monitoring after reversal.",
+      "difficulty": 2,
+      "clinicalStem": "A patient receives naloxone during a monitored response to opioid-associated respiratory depression. Breathing improves. Which interpretation supports continued monitoring?",
+      "choices": [
+        "Naloxone competitively antagonizes opioid receptors and the opioid effect may recur after naloxone wears off.",
+        "Naloxone permanently eliminates opioids from circulation.",
+        "Improved breathing proves there was no opioid effect.",
+        "Naloxone slows opioid metabolism to extend pain relief."
+      ],
+      "correctChoices": [
+        0
+      ],
+      "rationale": "Naloxone competes at opioid receptors and can rapidly reverse opioid effects. Some opioids outlast it. Ongoing respiratory and consciousness monitoring, with escalation or repeat treatment per protocol, matters after the initial response.",
+      "hints": [
+        "Separate what happens at the receptor from what happens to drug clearance."
+      ],
+      "references": [
+        "MSD Manual Professional Edition, Clinical Pharmacology, Overview of Pharmacodynamics",
+        "U.S. National Library of Medicine, DailyMed drug labeling, product-specific professional information"
+      ],
+      "medications": [
+        "naloxone"
+      ],
+      "disorders": [
+        "Opioid-associated respiratory depression"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "receptor-antagonism"
+    },
+    {
+      "id": "inf-early-escalation",
+      "topicId": "inflammation-immunity-infection",
+      "subdomain": "Infection and inflammatory response",
+      "concept": "infection-deterioration",
+      "title": "A wound and a systemic change",
+      "objective": "Recognize deterioration during suspected infection.",
+      "difficulty": 2,
+      "clinicalStem": "An adult treated for an infected wound develops new confusion, a respiratory rate of 28/min and blood pressure of 82/46 mmHg. Which action is appropriate now?",
+      "choices": [
+        "Recheck the dressing at the scheduled time.",
+        "Wait for a positive blood culture before escalation.",
+        "Treat redness as the main problem and apply a compress.",
+        "Activate the urgent clinical response and assess airway, breathing and circulation while reporting the new findings."
+      ],
+      "correctChoices": [
+        3
+      ],
+      "rationale": "Hypotension, tachypnea, and new altered mentation during suspected infection are urgent signs of possible organ dysfunction. Escalate and reassess promptly while the care team evaluates the cause and initiates indicated treatment. Local wound findings cannot account for the urgency.",
+      "hints": [
+        "Match the response to new whole-body deterioration."
+      ],
+      "references": [
+        "Surviving Sepsis Campaign, International Guidelines for Management of Sepsis and Septic Shock (2021)"
+      ],
+      "medications": [],
+      "disorders": [
+        "Sepsis",
+        "Wound infection"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "infection-deterioration"
+    },
+    {
+      "id": "inf-muted-fever",
+      "topicId": "inflammation-immunity-infection",
+      "subdomain": "Infection and inflammatory response",
+      "concept": "infection-deterioration",
+      "title": "Deterioration without fever",
+      "objective": "Recognize infection-related deterioration when fever is absent.",
+      "difficulty": 2,
+      "clinicalStem": "An adult receiving prednisone has suspected pneumonia. Temperature is 37.2 °C, but oxygen need is rising, respiratory rate is 31/min and the patient is newly confused. Which finding should guide the immediate response?",
+      "choices": [
+        "The absence of fever establishes safety.",
+        "New respiratory deterioration and confusion require urgent assessment and escalation.",
+        "An elevated temperature is required before reassessment.",
+        "Prednisone increases the reliability of fever as a marker."
+      ],
+      "correctChoices": [
+        1
+      ],
+      "rationale": "New respiratory dysfunction and mental-status changes are concerning even without fever. Systemic glucocorticoids can blunt inflammatory findings. Escalate based on the changes in breathing and mentation and assess alternative contributors in parallel.",
+      "hints": [
+        "A temperature is one data point. Compare the whole patient with baseline."
+      ],
+      "references": [
+        "Surviving Sepsis Campaign, International Guidelines for Management of Sepsis and Septic Shock (2021)",
+        "U.S. National Library of Medicine, DailyMed drug labeling, product-specific professional information"
+      ],
+      "medications": [
+        "prednisone"
+      ],
+      "disorders": [
+        "Pneumonia",
+        "Sepsis"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "infection-deterioration"
+    },
+    {
+      "id": "abg-effective-ventilation",
+      "topicId": "fluids-electrolytes-abgs",
+      "subdomain": "Arterial blood gases",
+      "concept": "acute-respiratory-acidosis",
+      "title": "Rising carbon dioxide",
+      "objective": "Identify a primary respiratory acid-base disturbance.",
+      "difficulty": 2,
+      "clinicalStem": "An adult with newly shallow breathing has arterial pH 7.22, PaCO₂ 60 mmHg and HCO₃⁻ 24 mEq/L. Example references: pH 7.35–7.45, PaCO₂ 35–45 mmHg, HCO₃⁻ 22–26 mEq/L. Which process primarily explains the acidemia?",
+      "choices": [
+        "Primary respiratory acidosis",
+        "Primary respiratory alkalosis",
+        "Primary metabolic acidosis",
+        "Primary metabolic alkalosis"
+      ],
+      "correctChoices": [
+        0
+      ],
+      "rationale": "The pH is low and PaCO₂ is elevated. Carbon dioxide retention from inadequate ventilation explains the direction of the pH. Bicarbonate is near its reference range. In a real patient, assess ventilation and act on clinical instability in parallel with interpretation.",
+      "hints": [
+        "Which measured component pushes pH downward?"
+      ],
+      "references": [
+        "MSD Manual Professional Edition, Acid-Base Regulation and Disorders"
+      ],
+      "medications": [],
+      "disorders": [
+        "Respiratory acidosis"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "acute-respiratory-acidosis"
+    },
+    {
+      "id": "abg-fatigue-trend",
+      "topicId": "fluids-electrolytes-abgs",
+      "subdomain": "Arterial blood gases",
+      "concept": "acute-respiratory-acidosis",
+      "title": "Fatigue after an elevated work of breathing",
+      "objective": "Recognize carbon dioxide retention on a repeat ABG.",
+      "difficulty": 2,
+      "clinicalStem": "An adult tiring after prolonged labored breathing has pH 7.26, PaCO₂ 58 mmHg and HCO₃⁻ 25 mEq/L. Example references: pH 7.35–7.45, PaCO₂ 35–45 mmHg, HCO₃⁻ 22–26 mEq/L. What is the primary acid-base disturbance?",
+      "choices": [
+        "Metabolic alkalosis",
+        "Metabolic acidosis",
+        "Respiratory alkalosis",
+        "Respiratory acidosis"
+      ],
+      "correctChoices": [
+        3
+      ],
+      "rationale": "A high PaCO₂ alongside acidemia points to a primary respiratory acidosis. A bicarbonate within the example reference range does not account for the low pH. Fatigue can signal failing ventilation despite previously vigorous effort.",
+      "hints": [
+        "Use the pH to decide acidemia or alkalemia, then identify which component explains it."
+      ],
+      "references": [
+        "MSD Manual Professional Edition, Acid-Base Regulation and Disorders"
+      ],
+      "medications": [],
+      "disorders": [
+        "Respiratory acidosis"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "acute-respiratory-acidosis"
+    },
+    {
+      "id": "fluid-isotonic-reassessment",
+      "topicId": "fluids-electrolytes-abgs",
+      "subdomain": "Fluid volume",
+      "concept": "fluid-reassessment",
+      "title": "A prescribed fluid bolus",
+      "objective": "Use multiple reassessment findings to evaluate an intervention.",
+      "difficulty": 2,
+      "clinicalStem": "An adult with gastrointestinal fluid loss has received an ordered isotonic fluid bolus. Which reassessment findings together best help evaluate response and emerging harm? Select all that apply.",
+      "choices": [
+        "Blood pressure, pulse and perfusion trend",
+        "Patient's eye color after the bolus",
+        "New crackles or increased oxygen requirement",
+        "Urine output trend when available"
+      ],
+      "correctChoices": [
+        0,
+        2,
+        3
+      ],
+      "rationale": "Vital signs and perfusion indicate circulatory response, and urine output provides a trend in organ perfusion alongside other data. New respiratory findings may signal fluid intolerance. Eyes do not provide an appropriate response measure.",
+      "hints": [
+        "Check both the intended circulatory benefit and respiratory tolerance."
+      ],
+      "references": [
+        "MSD Manual Professional Edition, Water and Sodium Balance",
+        "NICE guideline NG148, Acute kidney injury: prevention, detection and management"
+      ],
+      "medications": [],
+      "disorders": [],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "fluid-reassessment"
+    },
+    {
+      "id": "resp-inhaler-rinse",
+      "topicId": "respiratory",
+      "subdomain": "Airways and inhalation therapy",
+      "concept": "inhaled-steroid-teaching",
+      "title": "An inhaled corticosteroid at discharge",
+      "objective": "Teach a practical way to reduce a local inhaled adverse effect.",
+      "difficulty": 1,
+      "clinicalStem": "An adult starts maintenance budesonide by inhalation. Which action reduces the risk of oral candidiasis after the scheduled dose?",
+      "choices": [
+        "Use the inhaler only when severe symptoms begin.",
+        "Swallow the rinse water after each dose.",
+        "Rinse the mouth with water and spit after use.",
+        "Stop the controller whenever symptoms improve."
+      ],
+      "correctChoices": [
+        2
+      ],
+      "rationale": "Rinsing and spitting reduces local exposure to inhaled corticosteroid and lowers the risk of oral candidiasis. Budesonide alone is a maintenance anti-inflammatory medication. Follow the specific inhaler instructions and the prescribed asthma action plan.",
+      "hints": [
+        "Focus on reducing medicine left in the mouth after use."
+      ],
+      "references": [
+        "Global Initiative for Asthma, Global Strategy for Asthma Management and Prevention",
+        "U.S. National Library of Medicine, DailyMed drug labeling, product-specific professional information"
+      ],
+      "medications": [
+        "budesonide"
+      ],
+      "disorders": [
+        "Asthma"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "inhaled-steroid-teaching"
+    },
+    {
+      "id": "resp-inhaler-hoarse",
+      "topicId": "respiratory",
+      "subdomain": "Airways and inhalation therapy",
+      "concept": "inhaled-steroid-teaching",
+      "title": "A new local symptom after maintenance therapy",
+      "objective": "Connect inhaled corticosteroid adverse effects with patient teaching.",
+      "difficulty": 1,
+      "clinicalStem": "An adult using scheduled inhaled fluticasone reports new mouth soreness and white patches. What is the most appropriate nursing response?",
+      "choices": [
+        "Tell the patient to take extra fluticasone for the soreness.",
+        "Arrange assessment of the oral symptoms, and review rinsing and spitting after doses and device technique.",
+        "Assure the patient that inhaled products cannot affect the mouth.",
+        "Teach the patient to swallow the mouth rinse to clear deposits."
+      ],
+      "correctChoices": [
+        1
+      ],
+      "rationale": "Inhaled corticosteroid deposition can contribute to oral candidiasis, though white patches need assessment. Reinforce rinse-and-spit technique and device-specific instructions. Decisions about medication changes should be coordinated with the clinical team.",
+      "hints": [
+        "Think about the tissues the inhaler contacts before the medicine reaches the lungs."
+      ],
+      "references": [
+        "Global Initiative for Asthma, Global Strategy for Asthma Management and Prevention",
+        "U.S. National Library of Medicine, DailyMed drug labeling, product-specific professional information"
+      ],
+      "medications": [
+        "fluticasone"
+      ],
+      "disorders": [
+        "Asthma",
+        "Oral candidiasis"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "inhaled-steroid-teaching"
+    },
+    {
+      "id": "card-loop-diuresis",
+      "topicId": "cardiovascular",
+      "subdomain": "Heart failure and diuretic monitoring",
+      "concept": "loop-monitoring",
+      "title": "Relief of congestion",
+      "objective": "Evaluate loop-diuretic response and adverse effects.",
+      "difficulty": 2,
+      "clinicalStem": "An adult receiving furosemide for congestion reports easier breathing. Which findings should be monitored as treatment continues? Select all that apply.",
+      "choices": [
+        "Urine output and weight trends",
+        "Pupil color",
+        "Blood pressure and symptoms on standing",
+        "Potassium and kidney function"
+      ],
+      "correctChoices": [
+        0,
+        2,
+        3
+      ],
+      "rationale": "Furosemide increases sodium and water excretion, relieving congestion. Weight and output help assess response. Volume loss can contribute to hypotension, potassium loss and a change in kidney function, which are important monitoring targets.",
+      "hints": [
+        "Track whether excess fluid is leaving and whether perfusion or electrolytes are affected."
+      ],
+      "references": [
+        "AHA, ACC and HFSA, Guideline for the Management of Heart Failure (2022)",
+        "U.S. National Library of Medicine, DailyMed drug labeling, product-specific professional information"
+      ],
+      "medications": [
+        "furosemide"
+      ],
+      "disorders": [
+        "Heart failure"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "loop-monitoring"
+    },
+    {
+      "id": "card-loop-dizziness",
+      "topicId": "cardiovascular",
+      "subdomain": "Heart failure and diuretic monitoring",
+      "concept": "loop-monitoring",
+      "title": "Dizziness on standing during diuresis",
+      "objective": "Recognize adverse findings during treatment of fluid overload.",
+      "difficulty": 2,
+      "clinicalStem": "After repeated furosemide doses for congestion, an adult has improved breathing but new orthostatic dizziness and potassium 3.0 mEq/L (example reference 3.5–5.0). Which action best addresses these findings?",
+      "choices": [
+        "Report the new symptoms and potassium result, assess volume and rhythm as indicated, and verify the next dose plan.",
+        "Increase diuresis automatically because breathing improved.",
+        "Treat the potassium result as normal for a patient on a loop diuretic.",
+        "Teach the patient that dizziness proves the medication is working safely."
+      ],
+      "correctChoices": [
+        0
+      ],
+      "rationale": "Congestion can improve while excessive volume loss or electrolyte depletion develops. Orthostatic symptoms and low potassium need reassessment and a review of dosing and replacement orders. Potassium depletion can increase arrhythmia risk.",
+      "hints": [
+        "An intended effect and an adverse effect can occur together."
+      ],
+      "references": [
+        "AHA, ACC and HFSA, Guideline for the Management of Heart Failure (2022)",
+        "U.S. National Library of Medicine, DailyMed drug labeling, product-specific professional information"
+      ],
+      "medications": [
+        "furosemide"
+      ],
+      "disorders": [
+        "Heart failure",
+        "Hypokalemia"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "loop-monitoring"
+    },
+    {
+      "id": "endo-hypo-aware",
+      "topicId": "endocrine",
+      "subdomain": "Diabetes",
+      "concept": "hypoglycemia-safe-response",
+      "title": "Low glucose in an alert adult",
+      "objective": "Match a hypoglycemia treatment route to a patient's ability to swallow.",
+      "difficulty": 2,
+      "clinicalStem": "An awake, cooperative adult has tremor and a fingerstick glucose of 54 mg/dL. The patient can swallow safely. Which response is appropriate?",
+      "choices": [
+        "Wait for the next meal to raise glucose.",
+        "Give the scheduled rapid-acting insulin before treating the low glucose.",
+        "Give fast-acting oral carbohydrate per protocol, then recheck glucose and symptoms at the protocol interval.",
+        "Encourage exercise to raise the glucose."
+      ],
+      "correctChoices": [
+        2
+      ],
+      "rationale": "An alert person who can safely swallow can receive fast-acting oral carbohydrate. Recheck glucose and symptoms to confirm recovery and repeat treatment or escalate if indicated. Insulin or exercise can make the low glucose worse.",
+      "hints": [
+        "First consider alertness and ability to swallow."
+      ],
+      "references": [
+        "American Diabetes Association, Standards of Care in Diabetes, glycemic goals and hypoglycemia"
+      ],
+      "medications": [
+        "insulin",
+        "oral glucose"
+      ],
+      "disorders": [
+        "Diabetes",
+        "Hypoglycemia"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "hypoglycemia-safe-response"
+    },
+    {
+      "id": "endo-hypo-drowsy",
+      "topicId": "endocrine",
+      "subdomain": "Diabetes",
+      "concept": "hypoglycemia-safe-response",
+      "title": "Low glucose with unsafe swallowing",
+      "objective": "Recognize when oral hypoglycemia treatment is unsafe.",
+      "difficulty": 2,
+      "clinicalStem": "A hospitalized adult who uses insulin is difficult to arouse. Bedside glucose is 42 mg/dL, and the patient cannot swallow safely. What is the best immediate response?",
+      "choices": [
+        "Activate urgent assistance, assess airway and breathing, and use the ordered nonoral hypoglycemia rescue protocol.",
+        "Put juice in the patient's mouth and reassess after the meal.",
+        "Wait for the next routine glucose check.",
+        "Arrange diabetes teaching before treatment."
+      ],
+      "correctChoices": [
+        0
+      ],
+      "rationale": "Altered consciousness plus confirmed low glucose requires prompt treatment. Oral intake risks aspiration. The nurse assesses airway and breathing, summons help and uses facility-approved nonoral treatment such as IV dextrose or glucagon as appropriate. Reassess after intervention.",
+      "hints": [
+        "Use a route that avoids aspiration while treating promptly."
+      ],
+      "references": [
+        "American Diabetes Association, Standards of Care in Diabetes, glycemic goals and hypoglycemia",
+        "U.S. National Library of Medicine, DailyMed drug labeling, product-specific professional information"
+      ],
+      "medications": [
+        "insulin",
+        "dextrose",
+        "glucagon"
+      ],
+      "disorders": [
+        "Diabetes",
+        "Hypoglycemia"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "hypoglycemia-safe-response"
+    },
+    {
+      "id": "endo-adrenal-gi",
+      "topicId": "endocrine",
+      "subdomain": "Adrenal disorders",
+      "concept": "adrenal-crisis-recognition",
+      "title": "Vomiting with primary adrenal insufficiency",
+      "objective": "Recognize signs of possible adrenal crisis.",
+      "difficulty": 2,
+      "clinicalStem": "An adult with primary adrenal insufficiency cannot keep down prescribed replacement medication and develops weakness and BP 78/44 mmHg. What is most appropriate?",
+      "choices": [
+        "Defer reassessment until the next scheduled dose.",
+        "Treat the presentation as possible adrenal crisis and activate urgent care for protocol-directed support and replacement.",
+        "Recommend withholding prescribed steroids for 24 hours.",
+        "Assume low blood pressure is harmless because it is expected in the diagnosis."
+      ],
+      "correctChoices": [
+        1
+      ],
+      "rationale": "Severe hypotension during illness with inadequate glucocorticoid availability suggests possible adrenal crisis. Prompt emergency assessment and ordered glucocorticoid and fluid support are time-critical. Other causes of shock should be evaluated in parallel.",
+      "hints": [
+        "Stress increases cortisol needs while vomiting can prevent oral replacement."
+      ],
+      "references": [
+        "Endocrine Society, Diagnosis and Treatment of Primary Adrenal Insufficiency clinical practice guideline"
+      ],
+      "medications": [
+        "hydrocortisone"
+      ],
+      "disorders": [
+        "Primary adrenal insufficiency",
+        "Adrenal crisis"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "adrenal-crisis-recognition"
+    },
+    {
+      "id": "endo-adrenal-infection",
+      "topicId": "endocrine",
+      "subdomain": "Adrenal disorders",
+      "concept": "adrenal-crisis-recognition",
+      "title": "Stress and missed replacement",
+      "objective": "Recognize possible adrenal crisis in another context.",
+      "difficulty": 2,
+      "clinicalStem": "An adult with known Addison disease missed replacement doses during a febrile illness, then develops confusion and blood pressure of 82/48 mmHg. Which action takes priority?",
+      "choices": [
+        "Give discharge teaching about sick-day planning.",
+        "Wait for a routine morning cortisol result.",
+        "Schedule follow-up in several days.",
+        "Activate urgent clinical response, communicate suspected adrenal crisis, and prepare for ordered emergency management."
+      ],
+      "correctChoices": [
+        3
+      ],
+      "rationale": "Illness raises cortisol demand, and missed replacement leaves the person at risk of crisis. Hypotension and confusion are urgent. The diagnosis and other causes of shock are evaluated during resuscitation. Routine education follows stabilization.",
+      "hints": [
+        "Recognize that this is an acute circulation and mental-status change."
+      ],
+      "references": [
+        "Endocrine Society, Diagnosis and Treatment of Primary Adrenal Insufficiency clinical practice guideline"
+      ],
+      "medications": [
+        "hydrocortisone"
+      ],
+      "disorders": [
+        "Primary adrenal insufficiency",
+        "Adrenal crisis"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "adrenal-crisis-recognition"
+    },
+    {
+      "id": "endo-adh-polyuria",
+      "topicId": "endocrine",
+      "subdomain": "ADH and water regulation",
+      "concept": "adh-water-balance",
+      "title": "High output after pituitary surgery",
+      "objective": "Interpret high-volume dilute urine in a water balance disorder.",
+      "difficulty": 2,
+      "clinicalStem": "After pituitary surgery an adult develops sustained high-volume dilute urine, thirst and serum sodium 150 mEq/L (example reference 135–145). Which mechanism fits the data?",
+      "choices": [
+        "Excess ADH causes renal free-water retention.",
+        "Increased aldosterone causes urine to become more concentrated.",
+        "Deficient ADH effect limits free-water reabsorption, causing water loss.",
+        "Primary water excess causes dilutional hyponatremia."
+      ],
+      "correctChoices": [
+        2
+      ],
+      "rationale": "ADH normally promotes water reabsorption in the collecting duct. In central diabetes insipidus, secretion is inadequate. Dilute high-output urine with rising serum sodium is consistent with free-water loss. Monitor fluid balance and urgently report worsening findings.",
+      "hints": [
+        "Decide whether the patient is losing free water or retaining it."
+      ],
+      "references": [
+        "Society for Endocrinology, Inpatient management of cranial diabetes insipidus",
+        "MSD Manual Professional Edition, Water and Sodium Balance"
+      ],
+      "medications": [
+        "desmopressin"
+      ],
+      "disorders": [
+        "Central diabetes insipidus"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "adh-water-balance"
+    },
+    {
+      "id": "endo-adh-concentrated",
+      "topicId": "endocrine",
+      "subdomain": "ADH and water regulation",
+      "concept": "adh-water-balance",
+      "title": "Concentrated urine with low serum tonicity",
+      "objective": "Interpret inappropriate water retention when ADH effect persists.",
+      "difficulty": 3,
+      "clinicalStem": "A clinically euvolemic adult has serum sodium 124 mEq/L (135–145), serum osmolality 260 mOsm/kg (275–295) and urine osmolality 470 mOsm/kg. The team has excluded major endocrine mimics. Which mechanism is most consistent with this pattern?",
+      "choices": [
+        "Persistent ADH effect causes free-water retention and keeps the urine concentrated despite low serum tonicity.",
+        "Lack of ADH effect causes dilute high-volume urine.",
+        "Poorly controlled diabetes always produces low measured serum osmolality.",
+        "The low serum sodium proves total-body sodium is depleted."
+      ],
+      "correctChoices": [
+        0
+      ],
+      "rationale": "With hypotonic serum a healthy response is suppression of ADH and production of dilute urine. Inappropriately concentrated urine suggests ongoing ADH effect in a compatible clinical context. This pattern supports SIADH when other causes are excluded.",
+      "hints": [
+        "Compare the urine concentration to what would be expected when the serum is already dilute."
+      ],
+      "references": [
+        "MSD Manual Professional Edition, Syndrome of Inappropriate Antidiuretic Hormone Secretion",
+        "MSD Manual Professional Edition, Water and Sodium Balance"
+      ],
+      "medications": [],
+      "disorders": [
+        "SIADH",
+        "Hyponatremia"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "adh-water-balance"
+    },
+    {
+      "id": "endo-thyroid-timing",
+      "topicId": "endocrine",
+      "subdomain": "Thyroid disorders",
+      "concept": "levothyroxine-absorption",
+      "title": "Morning thyroid replacement",
+      "objective": "Explain timing that supports consistent levothyroxine exposure.",
+      "difficulty": 1,
+      "clinicalStem": "An adult with primary hypothyroidism takes levothyroxine with breakfast and a calcium supplement every morning. Which teaching is most appropriate?",
+      "choices": [
+        "Calcium makes levothyroxine absorb faster when taken together.",
+        "Take levothyroxine consistently according to its instructions and separate the calcium supplement by at least four hours.",
+        "Take extra doses when calcium cannot be separated.",
+        "Use the dose only on days with fatigue."
+      ],
+      "correctChoices": [
+        1
+      ],
+      "rationale": "Concomitant calcium can reduce levothyroxine absorption. Standard labeling recommends consistent administration on an empty stomach and at least four hours from interfering agents such as calcium. Review thyroid lab follow-up with the prescriber before any self-directed dose change.",
+      "hints": [
+        "Consider an absorption interaction in the gut."
+      ],
+      "references": [
+        "American Thyroid Association, Guidelines for the Treatment of Hypothyroidism",
+        "U.S. National Library of Medicine, DailyMed drug labeling, product-specific professional information"
+      ],
+      "medications": [
+        "levothyroxine",
+        "calcium carbonate"
+      ],
+      "disorders": [
+        "Hypothyroidism"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "levothyroxine-absorption"
+    },
+    {
+      "id": "endo-thyroid-iron",
+      "topicId": "endocrine",
+      "subdomain": "Thyroid disorders",
+      "concept": "levothyroxine-absorption",
+      "title": "A new supplement and rising TSH",
+      "objective": "Recognize a clinically relevant absorption interaction.",
+      "difficulty": 2,
+      "clinicalStem": "An adult's TSH rose after starting oral iron at the same time as levothyroxine. Both drugs are otherwise taken consistently. What should the nurse address first in medication teaching?",
+      "choices": [
+        "Advise taking twice as much levothyroxine.",
+        "Explain that iron bypasses the gastrointestinal tract.",
+        "Teach the patient to stop thyroid replacement.",
+        "Review spacing iron at least four hours from levothyroxine and confirm the plan for thyroid laboratory follow-up."
+      ],
+      "correctChoices": [
+        3
+      ],
+      "rationale": "Oral iron can impair levothyroxine absorption. Adjusting timing can help; verify the plan and subsequent lab results with the care team. A dose increase without addressing coadministration may overreplace later if the interaction resolves.",
+      "hints": [
+        "What changed when the new supplement was added?"
+      ],
+      "references": [
+        "American Thyroid Association, Guidelines for the Treatment of Hypothyroidism",
+        "U.S. National Library of Medicine, DailyMed drug labeling, product-specific professional information"
+      ],
+      "medications": [
+        "levothyroxine",
+        "ferrous sulfate"
+      ],
+      "disorders": [
+        "Hypothyroidism"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "levothyroxine-absorption"
+    },
+    {
+      "id": "endo-parathyroid-postop",
+      "topicId": "endocrine",
+      "subdomain": "Parathyroid disorders",
+      "concept": "hypocalcemia-recognition",
+      "title": "Tingling after neck surgery",
+      "objective": "Recognize acute hypocalcemia after possible parathyroid dysfunction.",
+      "difficulty": 2,
+      "clinicalStem": "After thyroid surgery, an adult has perioral tingling and carpopedal spasm. Ionized calcium is 0.88 mmol/L (example reference 1.12–1.32). Which response is appropriate?",
+      "choices": [
+        "Report symptomatic hypocalcemia promptly and assess airway, rhythm, and vital signs while initiating ordered evaluation.",
+        "Assume the calcium is low because of albumin and ignore the symptoms.",
+        "Report potassium retention as the primary problem.",
+        "Wait until the next scheduled follow-up to assess."
+      ],
+      "correctChoices": [
+        0
+      ],
+      "rationale": "Low ionized calcium is a direct marker of reduced physiologically active calcium. After neck surgery, parathyroid injury or dysfunction is a possible cause. Neuromuscular symptoms require prompt assessment, including airway and rhythm risks.",
+      "hints": [
+        "Ionized calcium reflects the fraction available to tissues."
+      ],
+      "references": [
+        "Society for Endocrinology, Emergency management of acute hypocalcaemia in adult patients"
+      ],
+      "medications": [],
+      "disorders": [
+        "Hypocalcemia",
+        "Hypoparathyroidism"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "hypocalcemia-recognition"
+    },
+    {
+      "id": "endo-parathyroid-labs",
+      "topicId": "endocrine",
+      "subdomain": "Parathyroid disorders",
+      "concept": "hypocalcemia-recognition",
+      "title": "Cramps and an inappropriately low PTH",
+      "objective": "Link a low calcium and PTH pattern to reduced parathyroid response.",
+      "difficulty": 2,
+      "clinicalStem": "An adult with a history of neck surgery has hand cramps, low ionized calcium and parathyroid hormone below the lab reference range. Which explanation fits?",
+      "choices": [
+        "PTH excess is increasing serum calcium.",
+        "Reduced PTH effect can impair calcium regulation and contribute to hypocalcemia.",
+        "Low PTH is the expected compensatory response to low calcium.",
+        "A true low ionized calcium cannot cause cramps."
+      ],
+      "correctChoices": [
+        1
+      ],
+      "rationale": "Low calcium normally stimulates PTH. A low result despite hypocalcemia suggests insufficient hormone secretion in this setting. Review magnesium and other contributors with the clinical team and escalate new or worsening symptoms.",
+      "hints": [
+        "Ask whether PTH should rise or fall when serum calcium falls."
+      ],
+      "references": [
+        "Society for Endocrinology, Emergency management of acute hypocalcaemia in adult patients"
+      ],
+      "medications": [],
+      "disorders": [
+        "Hypocalcemia",
+        "Hypoparathyroidism"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "hypocalcemia-recognition"
+    },
+    {
+      "id": "endo-steroid-stop",
+      "topicId": "endocrine",
+      "subdomain": "Additional endocrine topics",
+      "concept": "glucocorticoid-suppression",
+      "title": "Stopping repeated systemic glucocorticoids",
+      "objective": "Explain why prolonged exposure can affect endogenous cortisol.",
+      "difficulty": 1,
+      "clinicalStem": "An adult who has taken systemic prednisone for months wants to stop immediately because the inflammatory symptoms improved. Which response is appropriate?",
+      "choices": [
+        "Abrupt stopping is safe whenever inflammation resolves.",
+        "Tapering is performed to prevent permanent hypertension.",
+        "Verify an individualized prescriber-directed plan because long-term exposure can suppress endogenous cortisol production.",
+        "Intermittently alternate higher doses and no doses without checking."
+      ],
+      "correctChoices": [
+        2
+      ],
+      "rationale": "Exogenous glucocorticoids suppress the hypothalamic-pituitary-adrenal axis. After prolonged treatment, abruptly withdrawing them may expose an inadequate cortisol response or allow the treated disease to recur. The prescriber tailors tapering and follow-up.",
+      "hints": [
+        "Improvement in the original disease does not establish recovery of endogenous cortisol production."
+      ],
+      "references": [
+        "European Society of Endocrinology and Endocrine Society, Diagnosis and Therapy of Glucocorticoid-induced Adrenal Insufficiency guideline (2024)",
+        "U.S. National Library of Medicine, DailyMed drug labeling, product-specific professional information"
+      ],
+      "medications": [
+        "prednisone"
+      ],
+      "disorders": [
+        "Glucocorticoid-induced adrenal insufficiency"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "glucocorticoid-suppression"
+    },
+    {
+      "id": "endo-steroid-stress",
+      "topicId": "endocrine",
+      "subdomain": "Additional endocrine topics",
+      "concept": "glucocorticoid-suppression",
+      "title": "A recent taper and an acute illness",
+      "objective": "Include prior steroid exposure in an urgent assessment.",
+      "difficulty": 2,
+      "clinicalStem": "An adult recently completed a prolonged systemic glucocorticoid taper. During an acute infection the patient becomes weak and hypotensive. What information is especially important to communicate with the urgent assessment?",
+      "choices": [
+        "Prior steroid exposure and the timing of the taper, because cortisol reserve may remain impaired.",
+        "Only the current temperature, because the steroid history no longer matters.",
+        "The taper establishes normal cortisol reserve in every patient.",
+        "Hypotension is expected after tapering and needs no urgent response."
+      ],
+      "correctChoices": [
+        0
+      ],
+      "rationale": "Recovery of the adrenal axis varies, and the stress of illness can uncover insufficient reserve. Document the dose, duration and last exposure if available. Hypotension still requires urgent evaluation for other causes including infection.",
+      "hints": [
+        "Think about cortisol demand during illness and prior axis suppression."
+      ],
+      "references": [
+        "European Society of Endocrinology and Endocrine Society, Diagnosis and Therapy of Glucocorticoid-induced Adrenal Insufficiency guideline (2024)"
+      ],
+      "medications": [
+        "prednisone"
+      ],
+      "disorders": [
+        "Glucocorticoid-induced adrenal insufficiency"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "glucocorticoid-suppression"
+    },
+    {
+      "id": "gi-cirrhosis-confusion",
+      "topicId": "gastrointestinal-liver",
+      "subdomain": "Liver disease",
+      "concept": "hepatic-encephalopathy-assessment",
+      "title": "New confusion with cirrhosis",
+      "objective": "Assess acute mental-status change and look for precipitants.",
+      "difficulty": 3,
+      "clinicalStem": "An adult with cirrhosis and an established baseline becomes newly inattentive and has asterixis. The family reports black stools. Which initial assessment is most appropriate?",
+      "choices": [
+        "Wait for an ammonia result before assessing the change.",
+        "Assess airway protection, vital signs and glucose, and escalate the acute change with concern for gastrointestinal bleeding.",
+        "Write off the symptoms as chronic because cirrhosis is known.",
+        "Encourage independent ambulation to restore orientation."
+      ],
+      "correctChoices": [
+        1
+      ],
+      "rationale": "New altered mental status requires prompt general assessment, with attention to airway protection and events such as bleeding, infection, medication effects or electrolyte issues. Gastrointestinal bleeding can precipitate hepatic encephalopathy and compromise circulation. Clinical evaluation should not wait for a single ammonia value.",
+      "hints": [
+        "Identify the immediate safety issue and a potential precipitant."
+      ],
+      "references": [
+        "AASLD guidance on hepatic encephalopathy and portal hypertension complications"
+      ],
+      "medications": [],
+      "disorders": [
+        "Cirrhosis",
+        "Hepatic encephalopathy",
+        "Gastrointestinal bleeding"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "hepatic-encephalopathy-assessment"
+    },
+    {
+      "id": "gi-lactulose-reassess",
+      "topicId": "gastrointestinal-liver",
+      "subdomain": "Liver disease",
+      "concept": "hepatic-encephalopathy-assessment",
+      "title": "A new finding during lactulose treatment",
+      "objective": "Reassess benefits and adverse effects during hepatic encephalopathy therapy.",
+      "difficulty": 2,
+      "clinicalStem": "An adult receiving scheduled lactulose for hepatic encephalopathy becomes more alert but develops frequent watery stools and dizziness. Which action best evaluates treatment?",
+      "choices": [
+        "Stop all reassessment because alertness improved.",
+        "Independently increase the dose to maximize stool output.",
+        "Conclude lactulose has no effect on fluid balance.",
+        "Assess stool frequency, vitals and hydration, review electrolytes, and verify whether the current regimen matches the ordered targets."
+      ],
+      "correctChoices": [
+        3
+      ],
+      "rationale": "Lactulose reduces intestinal ammonia absorption and is titrated to an ordered stool target. Watery stools and dizziness may indicate fluid or electrolyte loss even when cognition improves. Reassess both outcomes and verify orders before changing therapy.",
+      "hints": [
+        "Improved attention does not rule out a medication adverse effect."
+      ],
+      "references": [
+        "AASLD guidance on hepatic encephalopathy and portal hypertension complications",
+        "U.S. National Library of Medicine, DailyMed drug labeling, product-specific professional information"
+      ],
+      "medications": [
+        "lactulose"
+      ],
+      "disorders": [
+        "Hepatic encephalopathy"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "hepatic-encephalopathy-assessment"
+    },
+    {
+      "id": "skin-pressure-alert",
+      "topicId": "integumentary-musculoskeletal",
+      "subdomain": "Skin integrity",
+      "concept": "pressure-injury-prevention",
+      "title": "Heel at risk",
+      "objective": "Choose pressure redistribution and reassessment for a pressure-related skin change.",
+      "difficulty": 1,
+      "clinicalStem": "An immobile adult has a localized nonblanching color change over an intact heel. Which action addresses the likely cause while further assessment occurs?",
+      "choices": [
+        "Offload the heel, inspect surrounding tissue and review the repositioning and support plan.",
+        "Massage the discolored heel firmly.",
+        "Leave the heel resting on the mattress to monitor color.",
+        "Apply heat directly to the site."
+      ],
+      "correctChoices": [
+        0
+      ],
+      "rationale": "Localized nonblanching change over a bony prominence can indicate pressure injury. Offload and assess promptly, including appearance, temperature and tissue characteristics across skin tones. Massage may damage vulnerable tissue, and heat does not remove pressure.",
+      "hints": [
+        "Prevent further loading on the bony prominence."
+      ],
+      "references": [
+        "NPIAP, EPUAP and PPPIA, Prevention and Treatment of Pressure Ulcers/Injuries: Clinical Practice Guideline"
+      ],
+      "medications": [],
+      "disorders": [
+        "Pressure injury"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "pressure-injury-prevention"
+    },
+    {
+      "id": "skin-device-risk",
+      "topicId": "integumentary-musculoskeletal",
+      "subdomain": "Skin integrity",
+      "concept": "pressure-injury-prevention",
+      "title": "A device leaves a skin change",
+      "objective": "Recognize device-related pressure injury risk.",
+      "difficulty": 1,
+      "clinicalStem": "An adult's oxygen tubing leaves a persistent color change behind one ear. The tubing is still needed. What is the most appropriate response?",
+      "choices": [
+        "Remove prescribed oxygen indefinitely.",
+        "Pull the tubing tighter so it cannot move.",
+        "Assess the site, relieve device pressure while maintaining therapy, and plan repeat skin checks.",
+        "Wait for the skin to open before acting."
+      ],
+      "correctChoices": [
+        2
+      ],
+      "rationale": "Medical devices can concentrate pressure and shear. Reposition or protect the site with approved methods while maintaining oxygen delivery, then reassess. Interrupting required therapy or waiting for an open wound leaves avoidable risk.",
+      "hints": [
+        "Maintain the treatment while removing the local source of pressure."
+      ],
+      "references": [
+        "NPIAP, EPUAP and PPPIA, Prevention and Treatment of Pressure Ulcers/Injuries: Clinical Practice Guideline"
+      ],
+      "medications": [],
+      "disorders": [
+        "Device-related pressure injury"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "pressure-injury-prevention"
+    },
+    {
+      "id": "msk-compartment-risk",
+      "topicId": "integumentary-musculoskeletal",
+      "subdomain": "Musculoskeletal neurovascular assessment",
+      "concept": "compartment-deterioration",
+      "title": "Escalating pain with a lower-leg cast",
+      "objective": "Identify concerning findings of acute compartment syndrome.",
+      "difficulty": 2,
+      "clinicalStem": "After a lower-leg fracture, an adult develops severe escalating pain with passive toe stretch and new paresthesia despite prescribed analgesia. Distal pulses remain palpable. What is appropriate?",
+      "choices": [
+        "Arrange routine review because pulses are present.",
+        "Perform an urgent neurovascular assessment and escalate suspected compartment syndrome immediately.",
+        "Reassure the patient that stretch pain is expected.",
+        "Encourage vigorous exercise and reassess tomorrow."
+      ],
+      "correctChoices": [
+        1
+      ],
+      "rationale": "Pain out of proportion and pain on passive stretch with new sensory changes are concerning for compartment syndrome. Pulses may persist until late. Prompt escalation is critical to prevent permanent damage.",
+      "hints": [
+        "The presence of pulses does not exclude an early limb-threatening process."
+      ],
+      "references": [
+        "American Academy of Orthopaedic Surgeons, OrthoInfo: Compartment Syndrome"
+      ],
+      "medications": [],
+      "disorders": [
+        "Acute compartment syndrome"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "compartment-deterioration"
+    },
+    {
+      "id": "neuro-stroke-face",
+      "topicId": "neurology",
+      "subdomain": "Acute neurologic change",
+      "concept": "stroke-escalation",
+      "title": "New facial droop and language difficulty",
+      "objective": "Identify an acute focal deficit and act promptly.",
+      "difficulty": 2,
+      "clinicalStem": "An inpatient suddenly develops a facial droop and difficulty finding words. A family member saw the patient normal ten minutes earlier. What should the nurse do?",
+      "choices": [
+        "Wait for the next assessment round to establish a trend.",
+        "Offer food to help gauge alertness.",
+        "Document the event and contact the primary team the next day.",
+        "Activate the stroke pathway, record last known well, and obtain immediate clinical assessment including glucose per protocol."
+      ],
+      "correctChoices": [
+        3
+      ],
+      "rationale": "Sudden focal deficits are a stroke emergency. Last known well guides evaluation, and rapid glucose testing detects a treatable mimic without delaying response. Avoid oral intake until the swallowing safety process is completed.",
+      "hints": [
+        "Timing is important even when the exact cause is still unclear."
+      ],
+      "references": [
+        "American Heart Association and American Stroke Association, acute ischemic stroke guidance"
+      ],
+      "medications": [],
+      "disorders": [
+        "Stroke",
+        "Hypoglycemia"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "stroke-escalation"
+    },
+    {
+      "id": "neuro-stroke-weakness",
+      "topicId": "neurology",
+      "subdomain": "Acute neurologic change",
+      "concept": "stroke-escalation",
+      "title": "New unilateral weakness at handoff",
+      "objective": "Recognize an acute possible stroke in another presentation.",
+      "difficulty": 2,
+      "clinicalStem": "During shift change, an adult abruptly cannot lift the left arm and has slurred speech. A colleague reports the patient was normal about 25 minutes earlier. Which action has priority?",
+      "choices": [
+        "Activate the facility stroke response and relay the last-known-well time and observed deficits.",
+        "Administer a snack before assessing swallowing.",
+        "Wait to see whether symptoms persist for an hour.",
+        "Assume weakness reflects bed rest without further assessment."
+      ],
+      "correctChoices": [
+        0
+      ],
+      "rationale": "New unilateral weakness with a speech change is time-critical. Activate the stroke process, report last known well, and follow immediate assessment procedures such as bedside glucose and airway evaluation. Symptoms that improve still require urgent evaluation.",
+      "hints": [
+        "Focus on the abrupt focal change rather than the patient's history of bed rest."
+      ],
+      "references": [
+        "American Heart Association and American Stroke Association, acute ischemic stroke guidance"
+      ],
+      "medications": [],
+      "disorders": [
+        "Stroke"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "stroke-escalation"
+    },
+    {
+      "id": "heme-iron-depletion",
+      "topicId": "hematology",
+      "subdomain": "Anemia",
+      "concept": "iron-deficiency-pattern",
+      "title": "Low hemoglobin with depleted iron stores",
+      "objective": "Interpret a pattern compatible with iron deficiency.",
+      "difficulty": 1,
+      "clinicalStem": "An adult with fatigue has hemoglobin 9.5 g/dL (local reference 12–16), MCV 72 fL (80–100), and ferritin 8 ng/mL (15–150). Which interpretation best fits?",
+      "choices": [
+        "Normal erythrocyte size and normal iron stores.",
+        "A pattern primarily consistent with vitamin B12 deficiency.",
+        "Microcytic anemia with low iron stores, consistent with iron deficiency.",
+        "The ferritin level identifies the site of blood loss."
+      ],
+      "correctChoices": [
+        2
+      ],
+      "rationale": "Low hemoglobin indicates anemia. Low MCV indicates microcytosis, and clearly low ferritin supports depleted iron stores. The cause of depletion, such as inadequate intake or bleeding, still needs clinical evaluation.",
+      "hints": [
+        "Interpret hemoglobin, cell size and iron stores together."
+      ],
+      "references": [
+        "MSD Manual Professional Edition, Overview of Anemia"
+      ],
+      "medications": [],
+      "disorders": [
+        "Iron deficiency anemia"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "iron-deficiency-pattern"
+    },
+    {
+      "id": "heme-iron-blood-loss",
+      "topicId": "hematology",
+      "subdomain": "Anemia",
+      "concept": "iron-deficiency-pattern",
+      "title": "What a microcytic pattern does and does not establish",
+      "objective": "Connect depleted iron stores to the need for evaluation of cause.",
+      "difficulty": 2,
+      "clinicalStem": "An adult has hemoglobin 10.2 g/dL (12–16), MCV 74 fL (80–100), and ferritin 6 ng/mL (15–150). The history includes intermittent blood in the stool. Which interpretation is most appropriate?",
+      "choices": [
+        "Treat this as normal for an older adult.",
+        "Recognize the iron deficiency pattern and report the possible blood loss for evaluation.",
+        "Diagnose a specific source of bleeding using ferritin alone.",
+        "Assume the anemia requires no care if the patient is ambulatory."
+      ],
+      "correctChoices": [
+        1
+      ],
+      "rationale": "Microcytosis and very low ferritin support iron deficiency. A history of blood in the stool adds concern for ongoing loss and needs assessment. The laboratory pattern cannot identify the bleeding source on its own.",
+      "hints": [
+        "Distinguish the anemia pattern from its underlying cause."
+      ],
+      "references": [
+        "MSD Manual Professional Edition, Overview of Anemia"
+      ],
+      "medications": [],
+      "disorders": [
+        "Iron deficiency anemia",
+        "Gastrointestinal bleeding"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "iron-deficiency-pattern"
+    },
+    {
+      "id": "renal-phys-filter",
+      "topicId": "renal-urinary",
+      "subdomain": "Renal physiology",
+      "concept": "renal-filtration-and-perfusion",
+      "title": "Filtration when perfusion falls",
+      "objective": "Connect glomerular filtration and effective renal perfusion.",
+      "difficulty": 1,
+      "clinicalStem": "An adult with significant fluid loss becomes hypotensive and urine output falls. With no evidence of outflow obstruction, what explains how low perfusion can reduce filtration?",
+      "choices": [
+        "The bladder begins to filter more solute.",
+        "Creatinine is reabsorbed into the urethra.",
+        "Collecting ducts generate higher glomerular pressure independently of circulation.",
+        "When perfusion falls beyond compensation, glomerular capillary filtration pressure can fall."
+      ],
+      "correctChoices": [
+        3
+      ],
+      "rationale": "Glomerular filtration depends on pressure across the filtration barrier. Autoregulation has limits, and a sufficient drop in effective renal perfusion can lower filtration. Falling output must also be assessed for obstruction and intrinsic injury.",
+      "hints": [
+        "Which part of the nephron filters plasma?"
+      ],
+      "references": [
+        "OpenStax, Anatomy and Physiology 2e, The Urinary System",
+        "NICE guideline NG148, Acute kidney injury: prevention, detection and management"
+      ],
+      "medications": [],
+      "disorders": [
+        "Acute kidney injury"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "renal-filtration-and-perfusion"
+    },
+    {
+      "id": "renal-phys-urine",
+      "topicId": "renal-urinary",
+      "subdomain": "Renal physiology",
+      "concept": "renal-filtration-and-perfusion",
+      "title": "A change in output with a change in circulation",
+      "objective": "Recognize that low urine output can reflect decreased perfusion.",
+      "difficulty": 2,
+      "clinicalStem": "After a period of sustained low blood pressure, an adult develops decreased urine output. The drainage tubing is patent and the bladder scan does not suggest retention. Which interpretation is most useful?",
+      "choices": [
+        "Reduced effective perfusion can reduce filtration; assess circulation and follow renal function and output trends.",
+        "A patent catheter establishes normal glomerular filtration.",
+        "An empty bladder proves the kidneys are receiving normal blood flow.",
+        "Low urine production excludes a kidney problem."
+      ],
+      "correctChoices": [
+        0
+      ],
+      "rationale": "The bladder and catheter findings make retention less likely, while the timing raises concern for low renal perfusion or associated kidney injury. Follow serial function and output, and assess the circulatory cause promptly.",
+      "hints": [
+        "A patent drain only tells you that urine reaching the bladder can leave."
+      ],
+      "references": [
+        "OpenStax, Anatomy and Physiology 2e, The Urinary System",
+        "NICE guideline NG148, Acute kidney injury: prevention, detection and management"
+      ],
+      "medications": [],
+      "disorders": [
+        "Acute kidney injury"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "renal-filtration-and-perfusion"
+    },
+    {
+      "id": "renal-aki-trend",
+      "topicId": "renal-urinary",
+      "subdomain": "Acute kidney injury",
+      "concept": "aki-serial-recognition",
+      "title": "An interval creatinine rise",
+      "objective": "Recognize acute kidney injury from a serial change.",
+      "difficulty": 2,
+      "clinicalStem": "Over 30 hours an adult's serum creatinine increases from 0.8 to 1.2 mg/dL. Output fell during vomiting. Which interpretation is appropriate?",
+      "choices": [
+        "Ignore the trend because the latest result is near some population reference limits.",
+        "The abrupt rise meets a commonly used AKI creatinine threshold; assess urine output, perfusion, drugs and possible obstruction.",
+        "Classify the pattern as chronic kidney disease from two values over 30 hours.",
+        "Diagnose intrinsic nephritis solely from this change."
+      ],
+      "correctChoices": [
+        1
+      ],
+      "rationale": "A serum creatinine rise of at least 0.3 mg/dL over 48 hours meets a commonly used AKI criterion. Trends relative to baseline matter more than a population range. Assess volume and hemodynamics, medication exposures, urine output and possible obstruction.",
+      "hints": [
+        "Compare the current result with the prior result and the time interval."
+      ],
+      "references": [
+        "NICE guideline NG148, Acute kidney injury: prevention, detection and management"
+      ],
+      "medications": [],
+      "disorders": [
+        "Acute kidney injury"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "aki-serial-recognition"
+    },
+    {
+      "id": "renal-aki-repeat",
+      "topicId": "renal-urinary",
+      "subdomain": "Acute kidney injury",
+      "concept": "aki-serial-recognition",
+      "title": "An apparently modest change in a second admission",
+      "objective": "Use creatinine trend to identify a possible acute process.",
+      "difficulty": 2,
+      "clinicalStem": "An adult's creatinine rises from 1.0 to 1.4 mg/dL in 36 hours after surgery. The urine output has been trending down. Which conclusion is best supported?",
+      "choices": [
+        "The current value excludes an acute problem.",
+        "The cause is known to be obstruction without assessment.",
+        "An acute kidney injury threshold is met and the cause needs evaluation.",
+        "A chronic diagnosis is confirmed solely by the postoperative sample."
+      ],
+      "correctChoices": [
+        2
+      ],
+      "rationale": "An increase of 0.4 mg/dL in less than 48 hours meets the common AKI creatinine criterion. Lower urine output gives a second reason to reassess. The data establish an acute change but do not determine its cause.",
+      "hints": [
+        "A rise can be clinically significant even if its absolute value looks modest."
+      ],
+      "references": [
+        "NICE guideline NG148, Acute kidney injury: prevention, detection and management"
+      ],
+      "medications": [],
+      "disorders": [
+        "Acute kidney injury"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "aki-serial-recognition"
+    },
+    {
+      "id": "renal-ckd-chronicity",
+      "topicId": "renal-urinary",
+      "subdomain": "Chronic kidney disease",
+      "concept": "ckd-persistence",
+      "title": "Distinguishing chronic and isolated abnormal results",
+      "objective": "Apply chronicity to classification of kidney disease.",
+      "difficulty": 2,
+      "clinicalStem": "An adult has eGFR 52 and 49 mL/min/1.73 m² measured four months apart during stable outpatient visits. Which feature supports chronic kidney disease?",
+      "choices": [
+        "Both measurements are above 45, so chronic disease is excluded.",
+        "A single result is the only value needed to establish duration.",
+        "eGFR measures urine concentration rather than filtration.",
+        "A filtration estimate below 60 persists for at least three months."
+      ],
+      "correctChoices": [
+        3
+      ],
+      "rationale": "CKD requires an abnormality of kidney structure or function persisting at least three months. eGFR below 60 mL/min/1.73 m² over four months during clinical stability supports the diagnosis. Other markers, especially urine albumin, help characterize risk.",
+      "hints": [
+        "How long is the abnormality documented?"
+      ],
+      "references": [
+        "KDIGO, Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease (2024)"
+      ],
+      "medications": [],
+      "disorders": [
+        "Chronic kidney disease"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "ckd-persistence"
+    },
+    {
+      "id": "renal-ckd-albumin",
+      "topicId": "renal-urinary",
+      "subdomain": "Chronic kidney disease",
+      "concept": "ckd-persistence",
+      "title": "Persistent albuminuria with preserved eGFR",
+      "objective": "Recognize that persistent markers of kidney damage can support CKD.",
+      "difficulty": 3,
+      "clinicalStem": "Reliable outpatient urine albumin-to-creatinine ratios are 110 and 125 mg/g four months apart (normal to mildly increased category below 30 mg/g). eGFR is 78 mL/min/1.73 m². Which interpretation is appropriate?",
+      "choices": [
+        "Persistent abnormal albuminuria can support CKD assessment even when eGFR is above 60.",
+        "An eGFR above 60 rules out any kidney damage.",
+        "Albuminuria only counts when eGFR is below 30.",
+        "The results establish an acute change due to dehydration."
+      ],
+      "correctChoices": [
+        0
+      ],
+      "rationale": "Persistent albuminuria is a marker of kidney damage when confirmed under appropriate conditions and can support CKD classification independently of eGFR below 60. Both albuminuria and filtration inform risk.",
+      "hints": [
+        "CKD criteria include structural or functional abnormalities over time."
+      ],
+      "references": [
+        "KDIGO, Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease (2024)"
+      ],
+      "medications": [],
+      "disorders": [
+        "Chronic kidney disease",
+        "Albuminuria"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "ckd-persistence"
+    },
+    {
+      "id": "renal-k-ecg",
+      "topicId": "renal-urinary",
+      "subdomain": "Fluid and electrolyte complications",
+      "concept": "renal-hyperkalemia-escalation",
+      "title": "Hyperkalemia and new ECG changes",
+      "objective": "Prioritize monitoring and urgent escalation of dangerous hyperkalemia.",
+      "difficulty": 3,
+      "clinicalStem": "An adult with impaired kidney function has a nonhemolyzed potassium of 6.7 mEq/L (example reference 3.5–5.0) and new ECG changes. Which nursing response is most appropriate?",
+      "choices": [
+        "Review potassium-rich foods and arrange outpatient follow-up.",
+        "Initiate urgent clinical escalation and cardiac monitoring and prepare to implement prescribed hyperkalemia treatment.",
+        "Wait several hours for a second routine sample before taking action.",
+        "Encourage extra potassium intake because urine output is low."
+      ],
+      "correctChoices": [
+        1
+      ],
+      "rationale": "Marked hyperkalemia with new ECG changes risks life-threatening arrhythmia. Urgent response and monitoring are required. Prescribed interventions can stabilize the myocardium, temporarily shift potassium or remove potassium, and require follow-up checks.",
+      "hints": [
+        "Which complication can develop before a routine repeat result returns?"
+      ],
+      "references": [
+        "UK Kidney Association, Clinical Practice Guideline: Management of Hyperkalaemia in Adults (2023)",
+        "NICE guideline NG148, Acute kidney injury: prevention, detection and management"
+      ],
+      "medications": [],
+      "disorders": [
+        "Hyperkalemia",
+        "Acute kidney injury"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "renal-hyperkalemia-escalation"
+    },
+    {
+      "id": "renal-k-rebound",
+      "topicId": "renal-urinary",
+      "subdomain": "Fluid and electrolyte complications",
+      "concept": "renal-hyperkalemia-escalation",
+      "title": "Reassess after potassium-shifting therapy",
+      "objective": "Explain why potassium and glucose must be rechecked.",
+      "difficulty": 3,
+      "clinicalStem": "After prescribed insulin with dextrose for severe hyperkalemia, an adult's ECG improves. What is the appropriate follow-up?",
+      "choices": [
+        "Stop potassium checks when the ECG improves.",
+        "Assume the treatment permanently removed potassium from the body.",
+        "Continue ordered ECG, potassium and glucose reassessment because shifting can wear off and hypoglycemia can occur.",
+        "Discontinue all glucose monitoring because dextrose was given."
+      ],
+      "correctChoices": [
+        2
+      ],
+      "rationale": "Insulin temporarily shifts potassium into cells rather than removing it. Potassium can rebound and the insulin can cause hypoglycemia even after dextrose. Follow protocol for repeat measurements and evaluate the need for definitive potassium removal.",
+      "hints": [
+        "Distinguish temporary redistribution from excretion."
+      ],
+      "references": [
+        "UK Kidney Association, Clinical Practice Guideline: Management of Hyperkalaemia in Adults (2023)",
+        "U.S. National Library of Medicine, DailyMed drug labeling, product-specific professional information"
+      ],
+      "medications": [
+        "insulin",
+        "dextrose"
+      ],
+      "disorders": [
+        "Hyperkalemia",
+        "Hypoglycemia"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "renal-hyperkalemia-escalation"
+    },
+    {
+      "id": "renal-pharm-ace",
+      "topicId": "renal-urinary",
+      "subdomain": "Renal pharmacology",
+      "concept": "raas-monitoring",
+      "title": "ACE inhibition and a kidney follow-up plan",
+      "objective": "Identify major safety monitoring after initiating an ACE inhibitor.",
+      "difficulty": 2,
+      "clinicalStem": "An adult with albuminuric CKD starts lisinopril. Which paired monitoring plan is appropriate after starting therapy or increasing the dose?",
+      "choices": [
+        "Hemoglobin and platelet count only.",
+        "Bilirubin and lipase only.",
+        "Sodium and visual acuity only.",
+        "Serum creatinine and potassium, with blood pressure and symptom review."
+      ],
+      "correctChoices": [
+        3
+      ],
+      "rationale": "ACE inhibitors reduce angiotensin II effects and can reduce albuminuria in indicated patients. They can raise potassium and alter glomerular hemodynamics, changing creatinine. Monitoring guides safe continuation, adjustment or further evaluation.",
+      "hints": [
+        "Consider how the renin-angiotensin system affects filtration pressure and potassium."
+      ],
+      "references": [
+        "KDIGO, Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease (2024)",
+        "U.S. National Library of Medicine, DailyMed drug labeling, product-specific professional information"
+      ],
+      "medications": [
+        "lisinopril"
+      ],
+      "disorders": [
+        "Chronic kidney disease",
+        "Hyperkalemia"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "raas-monitoring"
+    },
+    {
+      "id": "renal-pharm-arb",
+      "topicId": "renal-urinary",
+      "subdomain": "Renal pharmacology",
+      "concept": "raas-monitoring",
+      "title": "An ARB and an abnormal potassium trend",
+      "objective": "Recognize an adverse effect of angiotensin receptor blockade.",
+      "difficulty": 2,
+      "clinicalStem": "An adult with CKD has newly started losartan. Follow-up potassium rises from 4.5 to 5.8 mEq/L (example reference 3.5–5.0). The patient takes a potassium supplement. Which response is appropriate?",
+      "choices": [
+        "Review the result, renal function and medications with the care team promptly, including the supplement and required follow-up.",
+        "Tell the patient to increase the supplement.",
+        "Assume angiotensin receptor blockade cannot affect potassium.",
+        "Discard the repeat result because the baseline was normal."
+      ],
+      "correctChoices": [
+        0
+      ],
+      "rationale": "Angiotensin receptor blockade can increase potassium, and CKD and potassium supplementation can add risk. A rise warrants prompt clinical review, assessment of symptoms or more urgent findings, and a plan for repeat testing and therapies.",
+      "hints": [
+        "More than one factor can reduce the patient's margin for potassium excretion."
+      ],
+      "references": [
+        "KDIGO, Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease (2024)",
+        "U.S. National Library of Medicine, DailyMed drug labeling, product-specific professional information"
+      ],
+      "medications": [
+        "losartan",
+        "potassium supplement"
+      ],
+      "disorders": [
+        "Chronic kidney disease",
+        "Hyperkalemia"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "raas-monitoring"
+    },
+    {
+      "id": "urinary-bacteriuria",
+      "topicId": "renal-urinary",
+      "subdomain": "Additional renal and urinary topics",
+      "concept": "urinary-symptom-assessment",
+      "title": "A positive culture without urinary symptoms",
+      "objective": "Separate a positive culture from symptoms of urinary infection.",
+      "difficulty": 2,
+      "clinicalStem": "A stable nonpregnant adult who is not scheduled for a urologic procedure has a positive urine culture. There is no dysuria, new frequency, flank pain, fever, or hemodynamic instability. Which action best uses the evidence?",
+      "choices": [
+        "Begin antibiotics for every positive culture.",
+        "Review the indication with the team; the isolated culture does not establish symptomatic UTI.",
+        "Treat asymptomatic bacteriuria as sepsis.",
+        "Initiate indefinite antibiotic prophylaxis."
+      ],
+      "correctChoices": [
+        1
+      ],
+      "rationale": "Bacteriuria without symptoms is common and usually does not benefit from treatment outside specific indications, such as pregnancy or certain invasive urologic procedures. An isolated result requires clinical context. Escalate if findings of infection or instability develop.",
+      "hints": [
+        "What patient findings distinguish asymptomatic bacteriuria from symptomatic disease?"
+      ],
+      "references": [
+        "Infectious Diseases Society of America, Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria (2019)"
+      ],
+      "medications": [],
+      "disorders": [
+        "Asymptomatic bacteriuria",
+        "Urinary tract infection"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "urinary-symptom-assessment"
+    },
+    {
+      "id": "urinary-bacteriuria-catheter",
+      "topicId": "renal-urinary",
+      "subdomain": "Additional renal and urinary topics",
+      "concept": "urinary-symptom-assessment",
+      "title": "A positive result with a chronic catheter",
+      "objective": "Evaluate a urine result in an adult with a catheter.",
+      "difficulty": 2,
+      "clinicalStem": "An adult with a chronic catheter is at baseline, with no new localizing symptoms, fever, or hemodynamic instability. A urine culture sent during routine screening is positive. What should guide the nursing discussion?",
+      "choices": [
+        "Positive culture plus catheter always defines a symptomatic infection.",
+        "Change antibiotic classes until repeat cultures are sterile.",
+        "Review symptoms and indication rather than automatically labeling the culture as symptomatic infection.",
+        "Ignore all subsequent changes because the culture is already positive."
+      ],
+      "correctChoices": [
+        2
+      ],
+      "rationale": "Bacteriuria is common with long-term catheters. In a clinically stable patient without relevant symptoms, the result alone does not establish symptomatic infection. Monitor for clinical change and discuss the need for the catheter and appropriate clinical evaluation.",
+      "hints": [
+        "Treat the patient assessment and culture result as different kinds of evidence."
+      ],
+      "references": [
+        "Infectious Diseases Society of America, Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria (2019)"
+      ],
+      "medications": [],
+      "disorders": [
+        "Asymptomatic bacteriuria",
+        "Urinary tract infection"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "urinary-symptom-assessment"
+    },
+    {
+      "id": "case-suspected-hypoglycemia",
+      "topicId": "endocrine",
+      "subdomain": "Diabetes",
+      "concept": "hypoglycemia-safe-response",
+      "title": "Identify the bedside priority",
+      "objective": "Assess a new mental-status change in a patient at risk of low glucose.",
+      "difficulty": 2,
+      "clinicalStem": "A hospitalized adult with type 2 diabetes has eaten little and received the usual glipizide. The patient is awake but newly clammy and slowed. Breathing and circulation are stable. What is the next bedside assessment?",
+      "choices": [
+        "Obtain an immediate bedside glucose and assess swallow safety and symptoms.",
+        "Ask the patient to walk to the scale first.",
+        "Defer assessment until the scheduled meal.",
+        "Give another glipizide tablet before checking."
+      ],
+      "correctChoices": [
+        0
+      ],
+      "rationale": "New adrenergic and neuroglycopenic symptoms after reduced intake and glipizide warrant a prompt glucose check and assessment. Determine alertness and swallow safety so the route of any rescue treatment is appropriate. Keep other causes in mind if findings or response differ.",
+      "hints": [
+        "Check a readily reversible cause, then choose a route that matches alertness."
+      ],
+      "references": [
+        "American Diabetes Association, Standards of Care in Diabetes, glycemic goals and hypoglycemia",
+        "U.S. National Library of Medicine, DailyMed drug labeling, product-specific professional information"
+      ],
+      "medications": [
+        "glipizide"
+      ],
+      "disorders": [
+        "Diabetes",
+        "Hypoglycemia"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "hypoglycemia-safe-response",
+      "evidence": "Bedside glucose is 54 mg/dL. The patient is awake and cooperative and can swallow safely."
+    },
+    {
+      "id": "case-hypo-followup",
+      "topicId": "endocrine",
+      "subdomain": "Diabetes",
+      "concept": "hypoglycemia-reassessment",
+      "title": "Initial recovery after treatment",
+      "objective": "Plan reassessment and address recurrence after a sulfonylurea-associated event.",
+      "difficulty": 3,
+      "clinicalStem": "After fast-acting oral carbohydrate per protocol, a patient who took glipizide is alert and repeat glucose is 91 mg/dL. Admission labs show an acute creatinine rise. Which follow-up plan is safest? Select all that apply.",
+      "choices": [
+        "Continue scheduled glucose and symptom checks according to protocol.",
+        "Review intake, medication timing, and the next glipizide dose with the team.",
+        "Close the episode without a handoff because one value normalized.",
+        "Coordinate nutrition or a follow-up meal as indicated and report recurrent symptoms promptly."
+      ],
+      "correctChoices": [
+        0,
+        1,
+        3
+      ],
+      "rationale": "Initial normalization confirms a response at this time. Sulfonylurea effect can persist and recurrence is possible, especially with poor intake and acute illness. Document and communicate the episode, coordinate nutrition and check the medication plan. Reassess for recurrence.",
+      "hints": [
+        "A successful rescue does not end the monitoring period."
+      ],
+      "references": [
+        "American Diabetes Association, Standards of Care in Diabetes, glycemic goals and hypoglycemia",
+        "U.S. National Library of Medicine, DailyMed drug labeling, product-specific professional information"
+      ],
+      "medications": [
+        "glipizide",
+        "oral glucose"
+      ],
+      "disorders": [
+        "Diabetes",
+        "Hypoglycemia",
+        "Acute kidney injury"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "hypoglycemia-reassessment",
+      "evidence": "The next scheduled glucose is stable. Nursing handoff includes the acute kidney change and the prescriber plans medication review."
+    },
+    {
+      "id": "case-aki-med-history",
+      "topicId": "renal-urinary",
+      "subdomain": "Renal pharmacology",
+      "concept": "aki-drug-review",
+      "title": "Recover the true medication history",
+      "objective": "Identify medication exposures relevant to acute renal changes.",
+      "difficulty": 3,
+      "clinicalStem": "A patient with vomiting, low intake, and new AKI lists ramipril and furosemide. At bedside the patient adds that they started nonprescription ibuprofen for back pain. Which medication review is appropriate?",
+      "choices": [
+        "Over-the-counter drugs do not need to be recorded.",
+        "Recommend extra ibuprofen because the dose is not prescribed.",
+        "Document all three exposures, report the volume losses and renal trend, and request review of the acute dosing plan before further administration.",
+        "Tell the patient to discontinue all chronic medicines permanently without review."
+      ],
+      "correctChoices": [
+        2
+      ],
+      "rationale": "With volume depletion, these drugs can contribute through different effects on circulation or glomerular hemodynamics. NSAIDs can impair prostaglandin-mediated afferent dilation, ACE inhibition changes efferent tone, and diuresis can aggravate volume loss. The prescriber reviews acute risk, indication and dosing.",
+      "hints": [
+        "A nonprescription drug can interact with existing treatment and volume depletion."
+      ],
+      "references": [
+        "NICE guideline NG148, Acute kidney injury: prevention, detection and management",
+        "KDIGO, Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease (2024)",
+        "U.S. National Library of Medicine, DailyMed drug labeling, product-specific professional information"
+      ],
+      "medications": [
+        "ramipril",
+        "furosemide",
+        "ibuprofen"
+      ],
+      "disorders": [
+        "Acute kidney injury"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "aki-drug-review",
+      "evidence": "Medication reconciliation adds recent ibuprofen and identifies the need for urgent dose review."
+    },
+    {
+      "id": "case-aki-escalation",
+      "topicId": "renal-urinary",
+      "subdomain": "Acute kidney injury",
+      "concept": "aki-volume-escalation",
+      "title": "Report the evolving renal and circulation findings",
+      "objective": "Escalate possible low perfusion and reassess response.",
+      "difficulty": 3,
+      "clinicalStem": "After gastrointestinal losses, an adult's creatinine rose from 0.8 to 1.2 mg/dL in 30 hours and urine output is falling. The latest BP is 88/52 mmHg with new dizziness. What action is most appropriate?",
+      "choices": [
+        "Wait for the next morning lab.",
+        "Trend the creatinine only, because urine output has limited value.",
+        "Advise unrestricted water intake without assessing safety or orders.",
+        "Activate urgent clinical assessment, report the volume losses and renal trends, and prepare to reassess ordered intervention."
+      ],
+      "correctChoices": [
+        3
+      ],
+      "rationale": "Hypotension with symptoms is an urgent perfusion problem. Acute kidney findings and volume loss are relevant, but sepsis, bleeding, and other causes need assessment if indicated. What matters next is the patient's response and tolerance to ordered care.",
+      "hints": [
+        "The new blood pressure and symptoms change the priority."
+      ],
+      "references": [
+        "NICE guideline NG148, Acute kidney injury: prevention, detection and management",
+        "MSD Manual Professional Edition, Water and Sodium Balance"
+      ],
+      "medications": [],
+      "disorders": [
+        "Acute kidney injury",
+        "Volume depletion"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "aki-volume-escalation",
+      "evidence": "The urgent team starts ordered support and requests a medication and urine-output review."
+    },
+    {
+      "id": "case-resp-deterioration",
+      "topicId": "respiratory",
+      "subdomain": "Ventilation assessment",
+      "concept": "acute-ventilation-deterioration",
+      "title": "Recognize worsening ventilation",
+      "objective": "Initiate urgent assessment when a patient becomes drowsy with shallow breathing.",
+      "difficulty": 3,
+      "clinicalStem": "An adult who received a prescribed opioid after surgery is newly hard to wake with shallow breathing at 7/min. What should the nurse do immediately?",
+      "choices": [
+        "Wait to obtain the cause from the next scheduled lab.",
+        "Activate urgent assistance, assess and support airway and ventilation, and prepare protocol-directed reversal and monitoring.",
+        "Offer oral fluids to improve alertness.",
+        "Ask the patient to walk to test endurance."
+      ],
+      "correctChoices": [
+        1
+      ],
+      "rationale": "A marked decrease in ventilation and alertness is urgent. Airway and breathing support and emergency activation are priorities. Report opioid exposure and use ordered or protocol-directed reversal as appropriate while evaluating other causes.",
+      "hints": [
+        "Treat ineffective ventilation as a priority even before the cause is certain."
+      ],
+      "references": [
+        "U.S. National Library of Medicine, DailyMed drug labeling, product-specific professional information",
+        "MSD Manual Professional Edition, Acid-Base Regulation and Disorders"
+      ],
+      "medications": [
+        "naloxone",
+        "opioid analgesics"
+      ],
+      "disorders": [
+        "Opioid-associated respiratory depression"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "acute-ventilation-deterioration",
+      "evidence": "Ventilation support is underway and an arterial sample is available. The medication record shows a recent opioid dose."
+    },
+    {
+      "id": "case-resp-reassessment",
+      "topicId": "respiratory",
+      "subdomain": "Ventilation assessment",
+      "concept": "acute-ventilation-deterioration",
+      "title": "Reassessment after the urgent response",
+      "objective": "Recognize recurrent respiratory depression after transient improvement.",
+      "difficulty": 3,
+      "clinicalStem": "After an opioid reversal protocol, an adult's respiratory rate initially rises from 7 to 14/min. Later the nurse finds renewed drowsiness and shallow breathing at 8/min. What should happen next?",
+      "choices": [
+        "Continue routine discharge teaching because the first response was successful.",
+        "Administer the next opioid dose for expected rebound discomfort.",
+        "Reactivate urgent assessment and ventilation support, report recurrence, and follow the protocol for further treatment and monitoring.",
+        "Remove continuous monitoring to improve sleep."
+      ],
+      "correctChoices": [
+        2
+      ],
+      "rationale": "The effect of the opioid can outlast naloxone. Recurrent depression is a new emergency, requiring reassessment and intervention. A single normal respiratory rate after initial rescue does not establish safety for discharge or stop monitoring.",
+      "hints": [
+        "Judge the current breathing and alertness on their own merits."
+      ],
+      "references": [
+        "U.S. National Library of Medicine, DailyMed drug labeling, product-specific professional information",
+        "MSD Manual Professional Edition, Acid-Base Regulation and Disorders"
+      ],
+      "medications": [
+        "naloxone",
+        "opioid analgesics"
+      ],
+      "disorders": [
+        "Opioid-associated respiratory depression"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "acute-ventilation-deterioration",
+      "evidence": "Ventilation recovers after further ordered care and the patient remains under enhanced monitoring."
+    },
+    {
+      "id": "endo-dka-ketones",
+      "topicId": "endocrine",
+      "subdomain": "Diabetes",
+      "concept": "diabetic-ketoacidosis",
+      "title": "Ketones and a low bicarbonate",
+      "objective": "Connect inadequate insulin action with ketoacidosis.",
+      "difficulty": 3,
+      "clinicalStem": "An adult with type 1 diabetes and missed insulin has abdominal pain, deep breathing and glucose 310 mg/dL. Venous pH is 7.24 (example reference 7.32–7.43), bicarbonate 14 mEq/L (22–26), and β-hydroxybutyrate 4.2 mmol/L. Which interpretation best directs escalation?",
+      "choices": [
+        "This is isolated hyperglycemia without a change in acid-base state.",
+        "Ketone-associated acidosis supports concern for diabetic ketoacidosis and urgent monitored care.",
+        "Deep breathing proves primary respiratory alkalosis is the only problem.",
+        "This pattern identifies lactic acidosis, with ketones incidental."
+      ],
+      "correctChoices": [
+        1
+      ],
+      "rationale": "Insufficient insulin action can drive fat breakdown and ketone production. Ketones, acidemia, and low bicarbonate in this setting support concern for DKA. Deep breathing can be compensatory. Urgent protocol-directed care requires close monitoring, including potassium.",
+      "hints": [
+        "Interpret the glucose, ketones, and acid-base findings together."
+      ],
+      "references": [
+        "American Diabetes Association and collaborating societies, Hyperglycemic Crises in Adults With Diabetes: A Consensus Report (2024)"
+      ],
+      "medications": [
+        "insulin"
+      ],
+      "disorders": [
+        "Type 1 diabetes",
+        "Diabetic ketoacidosis"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "diabetic-ketoacidosis"
+    },
+    {
+      "id": "endo-dka-normal-glucose",
+      "topicId": "endocrine",
+      "subdomain": "Diabetes",
+      "concept": "diabetic-ketoacidosis",
+      "title": "Acidosis despite a lower-than-expected glucose",
+      "objective": "Recognize that glucose alone cannot exclude diabetic ketoacidosis.",
+      "difficulty": 3,
+      "clinicalStem": "An adult with type 2 diabetes has taken empagliflozin and has eaten little during an illness. The patient has vomiting, rapid breathing, glucose 172 mg/dL, β-hydroxybutyrate 4.5 mmol/L, and venous pH 7.23 (example reference 7.32–7.43). Which interpretation best guides nursing action?",
+      "choices": [
+        "Wait until the glucose exceeds 250 mg/dL before reporting possible DKA.",
+        "Treat the low pH as incidental because glucose is below 200 mg/dL.",
+        "Assume the pattern is expected in any patient who takes empagliflozin.",
+        "Promptly escalate significant ketonemia and acidosis, reporting SGLT2 inhibitor exposure and possible DKA."
+      ],
+      "correctChoices": [
+        3
+      ],
+      "rationale": "DKA can occur with glucose below typical hyperglycemic levels, including with SGLT2 inhibitor exposure and reduced intake. The degree of ketonemia and acidemia is concerning and warrants urgent assessment, including other causes of acidosis.",
+      "hints": [
+        "Check whether the ketone and acid-base findings remain concerning despite glucose below 200 mg/dL."
+      ],
+      "references": [
+        "American Diabetes Association and collaborating societies, Hyperglycemic Crises in Adults With Diabetes: A Consensus Report (2024)"
+      ],
+      "medications": [
+        "empagliflozin"
+      ],
+      "disorders": [
+        "Type 2 diabetes",
+        "Diabetic ketoacidosis"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "diabetic-ketoacidosis"
+    },
+    {
+      "id": "endo-cortisol-excess",
+      "topicId": "endocrine",
+      "subdomain": "Adrenal disorders",
+      "concept": "cortisol-excess",
+      "title": "A pattern of cortisol excess",
+      "objective": "Connect sustained cortisol excess to observed complications.",
+      "difficulty": 2,
+      "clinicalStem": "An adult being evaluated for endogenous cortisol excess has easy bruising, proximal muscle weakness, new hypertension and worsening glucose control. Which interpretation best links these findings?",
+      "choices": [
+        "Sustained cortisol excess can contribute to muscle weakness, skin fragility, hypertension and hyperglycemia.",
+        "Cortisol excess explains low glucose from increased insulin sensitivity.",
+        "These changes establish the precise location of a hormone-producing tumor.",
+        "Cortisol excess only affects the skin and cannot explain the other findings."
+      ],
+      "correctChoices": [
+        0
+      ],
+      "rationale": "Excess glucocorticoid effect can increase glucose and blood pressure and lead to muscle weakness and skin fragility. The pattern can guide evaluation but does not establish a specific cause or tumor location.",
+      "hints": [
+        "Look for findings spanning muscle, skin and metabolism."
+      ],
+      "references": [
+        "Endocrine Society, The Diagnosis of Cushing's Syndrome clinical practice guideline"
+      ],
+      "medications": [],
+      "disorders": [
+        "Cushing syndrome",
+        "Hyperglycemia"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "cortisol-excess"
+    },
+    {
+      "id": "endo-cortisol-med-review",
+      "topicId": "endocrine",
+      "subdomain": "Adrenal disorders",
+      "concept": "cortisol-excess",
+      "title": "Similar changes with a steroid medication history",
+      "objective": "Recognize iatrogenic glucocorticoid excess and review exposure.",
+      "difficulty": 2,
+      "clinicalStem": "An adult receiving prolonged systemic prednisone develops proximal weakness, easy bruising and rising glucose. What nursing action best applies the medication history?",
+      "choices": [
+        "Diagnose an adrenal tumor from the changes alone.",
+        "Recommend stopping prednisone immediately to test the cause.",
+        "Review the dose and formulation with the team, assess complications, and verify a supervised plan.",
+        "Exclude steroid-related effects because prednisone is given for inflammation."
+      ],
+      "correctChoices": [
+        2
+      ],
+      "rationale": "Long-term prednisone can cause clinical features of glucocorticoid excess while suppressing endogenous cortisol production. Review exposure and complications with the care team. Sudden discontinuation can be unsafe after prolonged use.",
+      "hints": [
+        "A drug can mimic high glucocorticoid effects and still suppress endogenous production."
+      ],
+      "references": [
+        "Endocrine Society, The Diagnosis of Cushing's Syndrome clinical practice guideline",
+        "European Society of Endocrinology and Endocrine Society, Diagnosis and Therapy of Glucocorticoid-induced Adrenal Insufficiency guideline (2024)"
+      ],
+      "medications": [
+        "prednisone"
+      ],
+      "disorders": [
+        "Iatrogenic Cushing syndrome",
+        "Glucocorticoid-induced adrenal insufficiency"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "cortisol-excess"
+    },
+    {
+      "id": "endo-thyroid-storm",
+      "topicId": "endocrine",
+      "subdomain": "Thyroid disorders",
+      "concept": "thyrotoxicosis-deterioration",
+      "title": "Systemic deterioration with hyperthyroidism",
+      "objective": "Identify acute deterioration requiring evaluation for severe thyrotoxicosis.",
+      "difficulty": 3,
+      "clinicalStem": "An adult known to have uncontrolled hyperthyroidism develops fever of 39.6 °C, heart rate 150/min and new agitation during an acute illness. Which response has priority?",
+      "choices": [
+        "Wait for a routine repeat TSH before reporting the change.",
+        "Activate urgent care and report the fever, rhythm and mental status with the thyroid history.",
+        "Assume symptoms are anxiety and begin discharge teaching.",
+        "Offer scheduled activity to reduce the pulse before reassessment."
+      ],
+      "correctChoices": [
+        1
+      ],
+      "rationale": "High fever, marked tachycardia, and new central nervous system findings in uncontrolled hyperthyroidism are concerning for thyroid storm. Urgent assessment and monitoring are required. Infection or another precipitant can coexist and should be evaluated.",
+      "hints": [
+        "Multiple organ systems are changing together and the thyroid history is relevant."
+      ],
+      "references": [
+        "American Thyroid Association, Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis"
+      ],
+      "medications": [],
+      "disorders": [
+        "Hyperthyroidism",
+        "Thyroid storm"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "thyrotoxicosis-deterioration"
+    },
+    {
+      "id": "endo-thyroid-postprocedure",
+      "topicId": "endocrine",
+      "subdomain": "Thyroid disorders",
+      "concept": "thyrotoxicosis-deterioration",
+      "title": "An escalating pattern after a procedure",
+      "objective": "Prioritize bedside instability while the etiology is evaluated.",
+      "difficulty": 3,
+      "clinicalStem": "Following a procedure, an adult with thyrotoxicosis develops marked tachycardia, increasing temperature, diarrhea and confusion. What is the best next nursing action?",
+      "choices": [
+        "Prioritize comfort measures and defer clinical assessment.",
+        "Document gastrointestinal losses and wait for outpatient review.",
+        "Explain that postoperative thyroid symptoms never require escalation.",
+        "Activate the urgent response and communicate the evolving vital signs, cognition and pre-existing thyrotoxicosis."
+      ],
+      "correctChoices": [
+        3
+      ],
+      "rationale": "Stress such as a procedure can precipitate severe thyrotoxicosis. The combination of systemic signs and mental-status change warrants immediate response. Care should focus on current instability while the team evaluates thyroid storm and competing diagnoses.",
+      "hints": [
+        "Consider how the procedure and thyroid history affect interpretation of an acute change."
+      ],
+      "references": [
+        "American Thyroid Association, Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis"
+      ],
+      "medications": [],
+      "disorders": [
+        "Thyrotoxicosis",
+        "Thyroid storm"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "thyrotoxicosis-deterioration"
+    },
+    {
+      "id": "endo-pth-inappropriate",
+      "topicId": "endocrine",
+      "subdomain": "Parathyroid disorders",
+      "concept": "pth-associated-hypercalcemia",
+      "title": "PTH fails to suppress during hypercalcemia",
+      "objective": "Interpret PTH and calcium together.",
+      "difficulty": 3,
+      "clinicalStem": "An adult undergoing evaluation for recurrent kidney stones has elevated albumin-adjusted calcium on repeat testing. PTH is in the upper half of its reference interval. Which interpretation is most appropriate?",
+      "choices": [
+        "A PTH within range rules out a parathyroid contribution.",
+        "Higher calcium should provoke higher PTH in a normal feedback loop.",
+        "PTH is inappropriately nonsuppressed for the elevated calcium and warrants evaluation for a PTH-dependent cause.",
+        "The stone history alone proves a particular parathyroid tumor."
+      ],
+      "correctChoices": [
+        2
+      ],
+      "rationale": "Elevated calcium normally suppresses PTH. A PTH result that is within its numerical reference interval can be inappropriate in the setting of confirmed hypercalcemia. Clinical evaluation distinguishes primary hyperparathyroidism from other PTH-dependent causes.",
+      "hints": [
+        "Ask how a normal parathyroid gland should respond when calcium is high."
+      ],
+      "references": [
+        "Fifth International Workshop, Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines (2022)"
+      ],
+      "medications": [],
+      "disorders": [
+        "Hypercalcemia",
+        "Primary hyperparathyroidism",
+        "Kidney stones"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "pth-associated-hypercalcemia"
+    },
+    {
+      "id": "endo-pth-suppressed",
+      "topicId": "endocrine",
+      "subdomain": "Parathyroid disorders",
+      "concept": "pth-associated-hypercalcemia",
+      "title": "A contrasting calcium and PTH pattern",
+      "objective": "Explain why suppressed PTH points away from a primary PTH-driven cause.",
+      "difficulty": 3,
+      "clinicalStem": "An adult with confirmed elevated ionized calcium has a PTH below the laboratory reference interval. Which explanation is most appropriate?",
+      "choices": [
+        "PTH is appropriately suppressed by high calcium, so the team should consider causes that do not depend on excess PTH.",
+        "Low PTH is evidence that excess PTH is driving the high calcium.",
+        "High calcium normally increases PTH release, so the result suggests high turnover alone.",
+        "These laboratory results independently identify the exact cause of hypercalcemia."
+      ],
+      "correctChoices": [
+        0
+      ],
+      "rationale": "High ionized calcium suppresses PTH through physiologic feedback. A low PTH makes a primary PTH-driven disorder less likely and helps direct evaluation. It does not identify an exact alternative cause by itself.",
+      "hints": [
+        "First determine whether PTH is behaving as expected for this calcium value."
+      ],
+      "references": [
+        "Fifth International Workshop, Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines (2022)"
+      ],
+      "medications": [],
+      "disorders": [
+        "Hypercalcemia"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "pth-associated-hypercalcemia"
+    },
+    {
+      "id": "renal-binder-meals",
+      "topicId": "renal-urinary",
+      "subdomain": "Renal pharmacology",
+      "concept": "phosphate-binder-meals",
+      "title": "A phosphate binder on the medication schedule",
+      "objective": "Explain how sevelamer works and when it is taken.",
+      "difficulty": 2,
+      "clinicalStem": "An adult with advanced CKD is prescribed sevelamer carbonate with meals for elevated phosphorus. Which teaching best matches its intended action?",
+      "choices": [
+        "Take it several hours before eating so it enters the bloodstream first.",
+        "Take it as directed with meals so it can bind dietary phosphate in the gut.",
+        "Take it only when swelling becomes visible.",
+        "Increase the dose independently after adding a higher-phosphate food."
+      ],
+      "correctChoices": [
+        1
+      ],
+      "rationale": "Sevelamer acts in the gastrointestinal tract to bind dietary phosphate. Timing with meals is important. Treatment is reviewed with the team using serial mineral labs and the prescribed regimen.",
+      "hints": [
+        "Consider where the binder and dietary phosphate must meet."
+      ],
+      "references": [
+        "KDIGO, Clinical Practice Guideline Update for CKD-Mineral and Bone Disorder (2017)",
+        "U.S. National Library of Medicine, DailyMed sevelamer carbonate prescribing information"
+      ],
+      "medications": [
+        "sevelamer carbonate"
+      ],
+      "disorders": [
+        "Chronic kidney disease",
+        "Hyperphosphatemia"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "phosphate-binder-meals"
+    },
+    {
+      "id": "renal-binder-bedtime",
+      "topicId": "renal-urinary",
+      "subdomain": "Renal pharmacology",
+      "concept": "phosphate-binder-meals",
+      "title": "Phosphorus remains above the intended range",
+      "objective": "Identify a correctable issue with binder administration before dose changes.",
+      "difficulty": 2,
+      "clinicalStem": "An adult who was prescribed sevelamer carbonate with meals reports taking all tablets at bedtime, hours after the last food. Phosphorus remains high. What is the best nursing response?",
+      "choices": [
+        "Explain that all doses at bedtime are equivalent to doses with meals.",
+        "Recommend doubling the next bedtime dose.",
+        "Review taking doses as prescribed with meals and confirm follow-up and medication timing with the team.",
+        "Advise abandoning all prescribed phosphate management."
+      ],
+      "correctChoices": [
+        2
+      ],
+      "rationale": "The binding action depends on sevelamer being in the gastrointestinal tract with dietary phosphate. Review actual intake and timing before assuming the prescribed dose is inadequate. Coordinate individualized changes and interactions with the care team.",
+      "hints": [
+        "The drug's local action depends on timing relative to food."
+      ],
+      "references": [
+        "KDIGO, Clinical Practice Guideline Update for CKD-Mineral and Bone Disorder (2017)",
+        "U.S. National Library of Medicine, DailyMed sevelamer carbonate prescribing information"
+      ],
+      "medications": [
+        "sevelamer carbonate"
+      ],
+      "disorders": [
+        "Chronic kidney disease",
+        "Hyperphosphatemia"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "phosphate-binder-meals"
+    },
+    {
+      "id": "renal-access-thrill",
+      "topicId": "renal-urinary",
+      "subdomain": "Additional renal and urinary topics",
+      "concept": "dialysis-access-patency",
+      "title": "A change in a working fistula",
+      "objective": "Recognize a possible loss of hemodialysis access patency.",
+      "difficulty": 2,
+      "clinicalStem": "An adult with a mature hemodialysis fistula reports that its usual vibration suddenly disappeared. The nurse cannot palpate the usual thrill. What action is appropriate?",
+      "choices": [
+        "Ask the patient to check again tomorrow.",
+        "Use the fistula arm for a routine blood draw to confirm flow.",
+        "Assume loss of thrill is normal between treatments.",
+        "Protect the access and notify the dialysis or vascular access team promptly for assessment."
+      ],
+      "correctChoices": [
+        3
+      ],
+      "rationale": "A new loss of the usual thrill can reflect substantially reduced flow or thrombosis. Prompt evaluation may preserve the access. Avoid unnecessary compression, venipuncture, or other use of the access limb while coordinating care.",
+      "hints": [
+        "Compare the current physical finding with this access's usual baseline."
+      ],
+      "references": [
+        "National Kidney Foundation, KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update"
+      ],
+      "medications": [],
+      "disorders": [
+        "Chronic kidney disease",
+        "Hemodialysis access dysfunction"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "dialysis-access-patency"
+    },
+    {
+      "id": "renal-access-bleeding-time",
+      "topicId": "renal-urinary",
+      "subdomain": "Additional renal and urinary topics",
+      "concept": "dialysis-access-patency",
+      "title": "New changes after dialysis sessions",
+      "objective": "Recognize signs that support evaluation of vascular access flow.",
+      "difficulty": 3,
+      "clinicalStem": "An adult reports that a mature dialysis access now takes longer to stop bleeding after each session, although bleeding has stopped today. The usual thrill has also changed. What is the safest interpretation?",
+      "choices": [
+        "Report both new trends to the dialysis team for assessment of access function and other causes of bleeding.",
+        "Assume the access is working better because bleeding lasts longer.",
+        "Use the access limb for routine blood pressures to test it.",
+        "Reassure the patient that the access never needs reassessment if today's bleeding stopped."
+      ],
+      "correctChoices": [
+        0
+      ],
+      "rationale": "Changes in thrill and recurrent prolonged bleeding after needle removal can signal access dysfunction, though anticoagulation and other causes also need review. Notify the dialysis team so they can assess access flow and plan follow-up.",
+      "hints": [
+        "Ask what changed across multiple treatments, beyond today's momentary status."
+      ],
+      "references": [
+        "National Kidney Foundation, KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update"
+      ],
+      "medications": [],
+      "disorders": [
+        "Chronic kidney disease",
+        "Hemodialysis access dysfunction"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "dialysis-access-patency"
+    },
+    {
+      "id": "inf-immunosuppressed-wound",
+      "topicId": "inflammation-immunity-infection",
+      "subdomain": "Immunity and anti-inflammatory therapy",
+      "concept": "immunosuppression-infection-assessment",
+      "title": "Little inflammatory response at a wound",
+      "objective": "Interpret reduced visible inflammation during glucocorticoid therapy.",
+      "difficulty": 2,
+      "clinicalStem": "An adult taking prolonged prednisone has new wound drainage and increased pain. The surrounding redness is mild. What is the best nursing response?",
+      "choices": [
+        "Reassure the patient that infection always produces marked redness.",
+        "Assess the wound and systemic findings and report the new changes despite mild erythema.",
+        "Suggest extra prednisone before assessing the wound.",
+        "Delay assessing the wound until a routine blood test is available."
+      ],
+      "correctChoices": [
+        1
+      ],
+      "rationale": "Glucocorticoids suppress inflammatory and immune responses. New drainage and pain warrant assessment even without pronounced redness. Check for systemic deterioration and review the wound and medication context with the care team.",
+      "hints": [
+        "Treatment can change the visibility of the body's inflammatory response."
+      ],
+      "references": [
+        "U.S. National Library of Medicine, DailyMed prednisone prescribing information",
+        "Surviving Sepsis Campaign, International Guidelines for Management of Sepsis and Septic Shock (2021)"
+      ],
+      "medications": [
+        "prednisone"
+      ],
+      "disorders": [
+        "Wound infection"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "immunosuppression-infection-assessment"
+    },
+    {
+      "id": "inf-immunosuppressed-teaching",
+      "topicId": "inflammation-immunity-infection",
+      "subdomain": "Immunity and anti-inflammatory therapy",
+      "concept": "immunosuppression-infection-assessment",
+      "title": "Infection teaching during systemic steroid therapy",
+      "objective": "Teach a patient to recognize concerning changes without depending on fever.",
+      "difficulty": 2,
+      "clinicalStem": "An adult taking prolonged systemic prednisone asks which new symptoms should be reported. Which advice best accounts for the medication's effects?",
+      "choices": [
+        "Wait for a very high fever before reporting new illness.",
+        "Stop prednisone whenever a new symptom appears.",
+        "Report new localizing or systemic infection symptoms promptly even if fever is absent, and review the medication plan with the care team.",
+        "Assume prednisone prevents bacterial complications of illness."
+      ],
+      "correctChoices": [
+        2
+      ],
+      "rationale": "Systemic glucocorticoids can increase susceptibility to infection and can blunt some inflammatory signs. Reporting new symptoms supports earlier assessment. Prolonged steroid treatment should follow a prescriber-directed plan.",
+      "hints": [
+        "Risk and the visibility of warning signs can both change."
+      ],
+      "references": [
+        "U.S. National Library of Medicine, DailyMed prednisone prescribing information",
+        "Surviving Sepsis Campaign, International Guidelines for Management of Sepsis and Septic Shock (2021)"
+      ],
+      "medications": [
+        "prednisone"
+      ],
+      "disorders": [
+        "Immunosuppression"
+      ],
+      "verification": "provisional",
+      "examRelevant": false,
+      "variantGroup": "immunosuppression-infection-assessment"
+    }
+  ],
+  "cases": [
+    {
+      "id": "missed-meal-renal-change",
+      "title": "Missed meal, changing kidney function",
+      "summary": "Assess new symptoms, treat a reversible cause, and coordinate follow-up for a patient with diabetes during an acute illness.",
+      "start": "notice",
+      "steps": [
+        {
+          "id": "notice",
+          "challengeId": "case-suspected-hypoglycemia",
+          "success": "rescue",
+          "feedback": "The meter shows 54 mg/dL and swallow safety is confirmed.",
+          "patientState": "The patient is newly clammy and slowed after eating little.",
+          "retry": "notice",
+          "retryFeedback": "The patient is still awake but remains symptomatic. Recheck immediate bedside priorities."
+        },
+        {
+          "id": "rescue",
+          "challengeId": "endo-hypo-aware",
+          "success": [
+            "renal-first",
+            "plan-first"
+          ],
+          "feedback": "The patient is alert after oral rescue and a repeat glucose reaches 91 mg/dL. Continue serial monitoring in either follow-up sequence.",
+          "patientState": "Tremor persists; bedside glucose is 54 mg/dL, with safe swallowing."
+        },
+        {
+          "id": "renal-first",
+          "challengeId": "renal-aki-trend",
+          "success": "plan-after-renal",
+          "feedback": "The creatinine trend meets an AKI threshold. The handoff now includes the acute change.",
+          "patientState": "Glucose has improved. The team can review renal trends while glucose checks continue."
+        },
+        {
+          "id": "plan-after-renal",
+          "challengeId": "case-hypo-followup",
+          "success": "complete",
+          "feedback": "Glucose remains stable through follow-up and the team prepares a safe medication and nutrition plan.",
+          "patientState": "The patient remains alert and the renal trend is in the record."
+        },
+        {
+          "id": "plan-first",
+          "challengeId": "case-hypo-followup",
+          "success": "renal-after-plan",
+          "feedback": "The nurse sets scheduled reassessment and coordinates nutrition and dose verification.",
+          "patientState": "Glucose has improved. The patient can help clarify what they ate and when."
+        },
+        {
+          "id": "renal-after-plan",
+          "challengeId": "renal-aki-trend",
+          "success": "complete",
+          "feedback": "The team recognizes acute kidney injury and updates the monitoring and medication plan.",
+          "patientState": "Glucose checks continue and the serial creatinine results are available."
+        }
+      ]
+    },
+    {
+      "id": "vomiting-low-output",
+      "title": "Vomiting, hypotension, and low urine output",
+      "summary": "Respond to a perfusion problem, understand kidney injury risk, and reassess the outcome of ordered treatment.",
+      "start": "escalate",
+      "steps": [
+        {
+          "id": "escalate",
+          "challengeId": "case-aki-escalation",
+          "success": [
+            "medication-first",
+            "fluid-first"
+          ],
+          "feedback": "The urgent team starts ordered support. Medication review and reassessment can proceed in either order as team responsibilities allow.",
+          "patientState": "The patient has new dizziness, BP 88/52 mmHg and falling urine output.",
+          "retry": "escalate",
+          "retryFeedback": "Dizziness and hypotension have not resolved. Escalation is urgent."
+        },
+        {
+          "id": "medication-first",
+          "challengeId": "case-aki-med-history",
+          "success": "fluid-after-medication",
+          "feedback": "Recent ibuprofen is added to the record and the care team reviews the plan while support continues.",
+          "patientState": "Support is underway and an over-the-counter exposure is missing from the record."
+        },
+        {
+          "id": "fluid-after-medication",
+          "challengeId": "fluid-isotonic-reassessment",
+          "success": "complete",
+          "feedback": "Pressure and perfusion improve, no respiratory intolerance is seen, and output is trending upward. Continue renal follow-up.",
+          "patientState": "The ordered fluid bolus is complete and the patient is ready for reassessment."
+        },
+        {
+          "id": "fluid-first",
+          "challengeId": "fluid-isotonic-reassessment",
+          "success": "medication-after-fluid",
+          "feedback": "Circulatory findings improve without new oxygen need. The team continues tracking urine output.",
+          "patientState": "An ordered fluid bolus is complete and the reassessment is due."
+        },
+        {
+          "id": "medication-after-fluid",
+          "challengeId": "case-aki-med-history",
+          "success": "complete",
+          "feedback": "The updated history identifies a renal risk during illness and supports a safer plan for the next scheduled medications.",
+          "patientState": "The circulation and output trends are in the record, but the new drug exposure is not."
+        }
+      ]
+    },
+    {
+      "id": "postoperative-ventilation",
+      "title": "Postoperative change in ventilation",
+      "summary": "Respond immediately to ineffective ventilation, use ABG and pharmacology clues, and recognize recurrent deterioration.",
+      "start": "airway",
+      "steps": [
+        {
+          "id": "airway",
+          "challengeId": "case-resp-deterioration",
+          "success": [
+            "gas-first",
+            "reversal-first"
+          ],
+          "feedback": "Urgent support is underway. Team review of respiratory and medication findings can occur in either order without delaying care.",
+          "patientState": "The patient has a respiratory rate of 7/min and is difficult to wake.",
+          "retry": "airway",
+          "retryFeedback": "The patient still has ineffective ventilation. Immediate action is required before reviewing secondary findings."
+        },
+        {
+          "id": "gas-first",
+          "challengeId": "abg-effective-ventilation",
+          "success": "reversal-after-gas",
+          "feedback": "The ABG is consistent with carbon dioxide retention. The team is already supporting breathing.",
+          "patientState": "Airway support has started and the ABG result is ready."
+        },
+        {
+          "id": "reversal-after-gas",
+          "challengeId": "pd-antagonist",
+          "success": "check-again",
+          "feedback": "Breathing initially improves after protocol-directed reversal. Monitoring continues for recurrent depression.",
+          "patientState": "The medication record supports opioid involvement and the team has administered the ordered reversal agent."
+        },
+        {
+          "id": "reversal-first",
+          "challengeId": "pd-antagonist",
+          "success": "gas-after-reversal",
+          "feedback": "The patient improves initially and the team continues monitoring because the opioid may outlast reversal.",
+          "patientState": "The clinical team has administered opioid reversal during ongoing respiratory support."
+        },
+        {
+          "id": "gas-after-reversal",
+          "challengeId": "abg-effective-ventilation",
+          "success": "check-again",
+          "feedback": "Review of the pre-reversal sample confirms primary carbon dioxide retention. Monitor the trend.",
+          "patientState": "The pre-reversal ABG is now available. The patient initially responded to the intervention."
+        },
+        {
+          "id": "check-again",
+          "challengeId": "case-resp-reassessment",
+          "success": "complete",
+          "feedback": "Recurrent depression is treated promptly and stable ventilation is documented with continued monitored care.",
+          "patientState": "The patient again appears drowsy, with shallow breathing at 8/min.",
+          "retry": "check-again",
+          "retryFeedback": "The earlier recovery has not persisted. Evaluate the current breathing and alertness."
+        }
+      ]
+    }
+  ],
+  "puzzles": [
+    {
+      "id": "abg-primary-pattern",
+      "title": "Sort the arterial blood gas printouts",
+      "topicId": "fluids-electrolytes-abgs",
+      "verification": "provisional",
+      "summary": "Sort the fictional adult ABGs by the primary acid-base disturbance. Example references: pH 7.35–7.45, PaCO₂ 35–45 mmHg, and HCO₃⁻ 22–26 mEq/L. Treat each printout as one simplified pattern.",
+      "items": [
+        {
+          "id": "post-sedation",
+          "label": "After sedation: pH 7.26, PaCO₂ 58 mmHg, HCO₃⁻ 25 mEq/L",
+          "group": "respiratory-acidosis"
+        },
+        {
+          "id": "new-tachypnea",
+          "label": "New tachypnea: pH 7.50, PaCO₂ 31 mmHg, HCO₃⁻ 23 mEq/L",
+          "group": "respiratory-alkalosis"
+        },
+        {
+          "id": "ketone-associated",
+          "label": "With elevated ketones: pH 7.31, PaCO₂ 29 mmHg, HCO₃⁻ 14 mEq/L",
+          "group": "metabolic"
+        },
+        {
+          "id": "fatigue-after-breathing",
+          "label": "After prolonged work of breathing: pH 7.25, PaCO₂ 62 mmHg, HCO₃⁻ 26 mEq/L",
+          "group": "respiratory-acidosis"
+        },
+        {
+          "id": "pain-associated",
+          "label": "During rapid breathing from acute pain: pH 7.53, PaCO₂ 27 mmHg, HCO₃⁻ 22 mEq/L",
+          "group": "respiratory-alkalosis"
+        },
+        {
+          "id": "gastric-losses",
+          "label": "After prolonged gastric losses: pH 7.49, PaCO₂ 47 mmHg, HCO₃⁻ 35 mEq/L",
+          "group": "metabolic"
+        }
+      ],
+      "groups": [
+        {
+          "id": "respiratory-acidosis",
+          "label": "Primary respiratory acidosis"
+        },
+        {
+          "id": "respiratory-alkalosis",
+          "label": "Primary respiratory alkalosis"
+        },
+        {
+          "id": "metabolic",
+          "label": "Primary metabolic disturbance"
+        }
+      ],
+      "rationale": "First identify acidemia or alkalemia. High PaCO₂ pushes pH downward, whereas low PaCO₂ raises it. Low bicarbonate pushes pH downward, whereas high bicarbonate raises it. The ketone example shows metabolic acidosis with a lower compensating PaCO₂. The gastric loss example shows metabolic alkalosis with a higher compensating PaCO₂. In practice, check the predicted compensation and assess ventilation, oxygenation, and the patient’s condition.",
+      "references": [
+        "MSD Manual Professional Edition, Acid-Base Regulation and Disorders"
+      ]
+    },
+    {
+      "id": "medication-safety-next-task",
+      "title": "Prepare the medication safety handoff",
+      "topicId": "pharmacology",
+      "verification": "provisional",
+      "summary": "Sort each handoff card by its primary next task. Every card describes a different fictional adult. Use the timing and the observed change to decide.",
+      "items": [
+        {
+          "id": "gabapentin-renal",
+          "label": "Gabapentin is due. Kidney function has declined and the patient reports new drowsiness. The patient is readily arousable and breathing normally.",
+          "group": "verify-plan"
+        },
+        {
+          "id": "diuresis-response",
+          "label": "Ordered furosemide was given for congestion. The scheduled response check is due, including breathing, output, and blood pressure.",
+          "group": "monitor-response"
+        },
+        {
+          "id": "controller-rinse",
+          "label": "A patient preparing for discharge can demonstrate their prescribed budesonide inhaler and asks how to reduce mouth irritation and thrush.",
+          "group": "teach-use"
+        },
+        {
+          "id": "lisinopril-potassium",
+          "label": "Lisinopril was newly prescribed, and the first follow-up potassium is unexpectedly elevated. The next dose has not been given.",
+          "group": "verify-plan"
+        },
+        {
+          "id": "glucose-rescue-response",
+          "label": "An alert patient received oral glucose per protocol. The interval for the scheduled repeat glucose and symptom check has arrived.",
+          "group": "monitor-response"
+        },
+        {
+          "id": "thyroid-calcium-timing",
+          "label": "A patient has prescriptions for levothyroxine and calcium carbonate. They ask how to time the tablets at home.",
+          "group": "teach-use"
+        }
+      ],
+      "groups": [
+        {
+          "id": "verify-plan",
+          "label": "Report the new finding and verify the next dose plan"
+        },
+        {
+          "id": "monitor-response",
+          "label": "Complete the scheduled reassessment after treatment"
+        },
+        {
+          "id": "teach-use",
+          "label": "Teach how to take an established medication"
+        }
+      ],
+      "rationale": "New sedation during declining renal function or unexpectedly elevated potassium after starting an ACE inhibitor needs assessment and dose-plan review. A scheduled reassessment after diuresis or hypoglycemia treatment checks benefit and possible complications. Teach patients to rinse and spit after an inhaled corticosteroid and to separate calcium carbonate from levothyroxine by at least four hours, following product instructions. Clinical instability would change the priority.",
+      "references": [
+        "U.S. National Library of Medicine, DailyMed prescribing information for gabapentin, lisinopril, furosemide, inhaled budesonide, and levothyroxine",
+        "American Diabetes Association, Standards of Care in Diabetes, glycemic goals and hypoglycemia"
+      ]
+    }
+  ]
+}

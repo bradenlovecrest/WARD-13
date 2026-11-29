@@ -8,6 +8,10 @@ Open [index.html](./index.html) in a modern browser to play offline. The game co
 
 **Online play:** GitHub Pages is not enabled automatically by this repository. A repository administrator can activate it from **Settings → Pages → Deploy from a branch → main / (root)**. Once Pages finishes deploying, the public game should be accessible at `https://bradenlovecrest.github.io/WARD-13/`. Do not treat the link as live until verified.
 
+## Academic Edition
+
+The NURS 311 Pathophysiology and Pharmacology study game is available in `academic/` on the academic development branch. Serve the repository locally with `python3 -m http.server 8000 --bind 127.0.0.1` and open `http://127.0.0.1:8000/academic/`. The [Academic Edition guide](./docs/ACADEMIC_EDITION.md) covers study modes, pack authoring and imports, and exam blueprints.
+
 ## 🧪 Current educational scope
 
 The installed content is **NURS 311 pharmacology remediation** covering:
@@ -23,7 +27,7 @@ Questions are **original practice content**, written with the previously provide
 
 ## 🛠️ Development approach
 
-The current working game is preserved as a single self-contained HTML file in `index.html`. Our next version will separate the engine from educational content, so future exam packs can be installed without changing room mechanics. See [architecture](docs/ARCHITECTURE.md) and [content-pack schema](docs/CONTENT_PACK_SPEC.md).
+The original working game is a self-contained HTML file in `index.html`. The Academic Edition uses a separate engine and data packs, so authors can extend the educational material independently of room mechanics. See the [original architecture notes](docs/ARCHITECTURE.md) and the [implemented pack schema](academic/schema/content-pack.schema.json).
 
 We are prioritizing:
 
@@ -44,7 +48,7 @@ We are prioritizing:
 
 - ✅ Standalone playable game committed
 - ⏳ GitHub Pages deployment to be configured and verified
-- 🔬 Reusable content packs and adaptive difficulty in design
+- 🔬 Local content packs and adaptive study in the Academic Edition
 - 🧩 Jigsaw and scene-based puzzle prototypes planned
 
 Built for learning and escape-room fun. No Replit credits required.

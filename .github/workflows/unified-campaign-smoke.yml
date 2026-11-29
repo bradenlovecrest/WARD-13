@@ -3,15 +3,17 @@ on:
   push:
     branches: [main]
     paths:
-      - "playtest/cinematic-episode/unified*"
-      - "playtest/cinematic-episode/assets/n316-firstwing-*"
+      - "playtest/cinematic-episode/**"
+      - "playtest/visual-lab-realistic/assets/**"
+      - "playtest/treatment-room/audio/**"
       - "tools/check_unified_campaign.mjs"
       - "tools/test_unified_campaign_browser.mjs"
       - ".github/workflows/unified-campaign-smoke.yml"
   pull_request:
     paths:
-      - "playtest/cinematic-episode/unified*"
-      - "playtest/cinematic-episode/assets/n316-firstwing-*"
+      - "playtest/cinematic-episode/**"
+      - "playtest/visual-lab-realistic/assets/**"
+      - "playtest/treatment-room/audio/**"
       - "tools/check_unified_campaign.mjs"
       - "tools/test_unified_campaign_browser.mjs"
       - ".github/workflows/unified-campaign-smoke.yml"

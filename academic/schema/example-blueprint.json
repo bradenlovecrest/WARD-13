@@ -1,0 +1,14 @@
+{
+  "id": "faculty-blueprint-template",
+  "title": "Example blueprint template · replace after faculty review",
+  "mode": "exam",
+  "length": 20,
+  "weights": {},
+  "excludeTopics": [],
+  "excludeModules": [],
+  "excludeConcepts": [],
+  "excludeChallenges": [],
+  "formats": ["single"],
+  "includeProvisional": false,
+  "examRelevantOnly": true
+}

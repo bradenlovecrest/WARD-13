@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-horror="low">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111a1b">
+  <meta name="color-scheme" content="dark">
+  <title>WARD-13 | Academic Edition</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-view">Skip to study controls</a>
+  <header class="academic-header">
+    <div class="academic-brand"><span>WARD-13</span> <span>Academic Edition</span></div>
+    <div class="toolbar">
+      <button id="home-button" type="button">Study desk</button>
+      <button id="open-journal" type="button">Journal &amp; inventory</button>
+      <button id="open-settings" type="button">Settings</button>
+    </div>
+  </header>
+  <main class="academic-main">
+    <section class="scene" id="scene" data-room="station" aria-labelledby="room-name">
+      <h1 id="room-name">The Missing Admission</h1>
+      <p id="room-description">NURS 311 · Pathophysiology and Pharmacology</p>
+      <p id="nurse-line" aria-live="polite">“The record is not the patient.” — N.U.R.S.E.</p>
+      <div class="toolbar"><button id="replay-voice" type="button">Play N.U.R.S.E. cue</button><span id="voice-status" role="status"></span></div>
+    </section>
+    <p class="status" id="notice" role="status" hidden></p>
+    <div id="main-view" tabindex="-1"><p>Loading the study desk…</p>
+      <noscript>The academic edition requires JavaScript. The original game is available <a href="../index.html">here</a>.</noscript>
+    </div>
+  </main>
+  <dialog id="journal-dialog" aria-labelledby="journal-title">
+    <h2 id="journal-title">Evidence journal &amp; inventory</h2>
+    <div id="journal-content"></div>
+    <form method="dialog"><button autofocus>Close journal</button></form>
+  </dialog>
+  <dialog id="settings-dialog" aria-labelledby="settings-title">
+    <h2 id="settings-title">Presentation settings</h2>
+    <div class="stack">
+      <label><input id="voice-enabled" type="checkbox"> Enable Tavi voice</label>
+      <label><input id="scares-enabled" type="checkbox"> Enable jump scares</label>
+      <label for="horror-intensity">Horror intensity</label>
+      <select id="horror-intensity">
+        <option value="off">Off</option><option value="low">Low · text cues</option><option value="full">Full</option>
+      </select>
+      <label for="audio-volume">Audio volume</label>
+      <input id="audio-volume" type="range" min="0" max="100" value="45">
+      <p>Captions and all study material are always available. Core interactions are untimed.</p>
+      <button id="preview-scare" type="button">Preview selected scare setting</button>
+    </div>
+    <form method="dialog"><button autofocus>Close settings</button></form>
+  </dialog>
+  <dialog id="scare-overlay" aria-labelledby="scare-title">
+    <h2 id="scare-title">Ward interruption</h2>
+    <img id="scare-art" alt="" hidden>
+    <p id="scare-caption"></p>
+    <button id="dismiss-scare" autofocus type="button">Continue</button>
+  </dialog>
+</body>
+</html>

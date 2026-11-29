@@ -1,6 +1,6 @@
 # WARD 13 — Educational content-pack specification (proposal v0.1)
 
-**Design document only.** The current HTML game does not yet load this format.
+**Historical proposal.** The Academic Edition uses a later version of this format. See the [authoring guide](ACADEMIC_EDITION.md) and [implemented v1 schema](../academic/schema/content-pack.schema.json).
 
 A content pack defines a course, its clinical concepts and puzzle challenges, independently of room graphics and reusable mechanical puzzle components.
 
