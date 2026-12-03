@@ -39,6 +39,7 @@ async function setUp(page, level, horror) {
   page.on('pageerror', error => errors.push(error.message));
   page.on('response', response => { if (response.status() >= 400 && !response.url().endsWith('/favicon.ico')) errors.push(response.url()); });
   assert.equal((await page.goto(url)).status(), 200);
+  assert.match(await page.locator('#interaction').innerText(), /student nurse.*Observation Four.*R. Vale.*00:13/s);
   await page.locator('#complexity').selectOption(level);
   await page.locator('#open-settings').click();
   await page.locator('#horror-intensity').selectOption(horror);
@@ -48,6 +49,9 @@ async function setUp(page, level, horror) {
   await page.locator('#settings-dialog').waitFor({ state: 'hidden' });
   assert.equal(await page.evaluate(() => document.activeElement.id), 'open-settings');
   await click(page, 'start');
+  await page.getByRole('button', { name: /Assignment & journal/ }).click();
+  assert.match(await page.locator('#journal-assignment').innerText(), /Verify that entry/);
+  await page.getByRole('button', { name: 'Close journal' }).click();
   assert.equal((await stored(page)).settings.complexity, level);
   assert.equal(await page.locator(selector('help')).count(), 0);
 }
@@ -78,6 +82,11 @@ async function conclude(page, ending) {
 
 async function civilian(page) {
   await setUp(page, 'civilian', 'full');
+  await click(page, 'inspect', 'carbon');
+  const margin = page.locator('.inspection details');
+  assert.equal(await margin.locator('p').isVisible(), false);
+  await margin.locator('summary').tap();
+  assert.match(await margin.innerText(), /My sister’s bringing my blue cup/);
   await page.getByRole('button', { name: 'Inspect Privacy blind' }).tap();
   assert.match(await page.locator('.inspection').textContent(), /cup/);
   assert.equal(await page.locator(selector('escalate')).count(), 1);
@@ -157,10 +166,10 @@ try {
   browser = await engine.launch({
     ...(engine === chromium && { args: ['--no-sandbox'], executablePath: process.env.CHROMIUM_PATH }),
   });
-  const mobile = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, reducedMotion: 'reduce' });
+  const mobile = await browser.newPage({ viewport: { width: 320, height: 568 }, isMobile: true, hasTouch: true, reducedMotion: 'reduce' });
   await civilian(mobile);
-  const desktop = await browser.newPage({ viewport: { width: 1280, height: 900 } });
-  await nursing(desktop);
+  const nursingMobile = await browser.newPage({ viewport: { width: 320, height: 568 }, isMobile: true, hasTouch: true });
+  await nursing(nursingMobile);
   assert.deepEqual(errors, []);
   console.log(`PASS (${engine.name()}): both presets and endings, recovery, independent settings, focus and save/resume.`);
 } finally {

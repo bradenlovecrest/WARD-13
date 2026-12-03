@@ -87,10 +87,12 @@ function sceneView() {
   $('play-intro').hidden = state.room !== 'station' || state.ended;
 }
 
+const assignment = "You’re the student nurse taking over Observation Four. Your patient is R. Vale. The census lists Vale as discharged at 00:13. Verify that entry before you sign the handoff.";
+
 function welcome() {
   return `<section class="panel stack">
     <h2>Verify the handoff</h2>
-    <p>You are the student nurse on the next shift. One patient was discharged at 00:13. Their room is still calling the station.</p>
+    <p>${assignment} The call light for Vale’s room is still on.</p>
     <p>Fictional formative prototype. This episode does not affect Academic Edition grades or mastery.</p>
     <label for="complexity">Clinical complexity</label><select id="complexity">${Object.entries(complexityLevels).map(([id, level]) =>
       `<option value="${id}"${id === state.settings.complexity ? ' selected' : ''}${level.available ? '' : ' disabled'}>${level.label}${level.available ? '' : ' · future'}</option>`).join('')}</select>
@@ -99,6 +101,8 @@ function welcome() {
 }
 
 function widget() {
+  if (state.focus === 'carbon') return `<details><summary>A note in the margin</summary>
+    <p>Vale, just before shift change: “My sister’s bringing my blue cup. She’ll pretend it’s an excuse to visit. Don’t tell her I know.”</p></details>`;
   if (state.focus === 'relay') return `<div class="instrument stack">
     <p class="record-label">Isolated bench replay</p>
     <div class="toolbar">${button('relay-frame', '00:01 · interruption', { value: 'outage', pressed: state.relay.frame === 'outage' })}
@@ -196,6 +200,7 @@ function roomPanel() {
 }
 
 function journal() {
+  $('journal-assignment').textContent = assignment;
   $('journal-entries').innerHTML = state.found.length ? `<dl>${state.found.map(id => {
     const item = currentEvidence(state, id);
     return `<dt>${escape(item.title)}</dt><dd>${escape(item.text)}</dd>`;
@@ -214,7 +219,7 @@ function render(previousFocus) {
   $('story-status').textContent = status();
   $('rooms').innerHTML = state.started && !inEnding ? Object.entries(rooms).map(([id, room]) =>
     button('room', room.name, { value: id, pressed: state.room === id })).join('') : '';
-  $('open-journal').textContent = `Evidence journal · ${state.found.length}`;
+  $('open-journal').textContent = `Assignment & journal · ${state.found.length}`;
   if ($('journal-dialog').open) journal();
   if (previousFocus) {
     const target = [...document.querySelectorAll('[data-action]')].find(element =>
